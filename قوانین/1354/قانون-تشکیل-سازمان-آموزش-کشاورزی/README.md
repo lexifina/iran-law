@@ -1,6 +1,6 @@
-# قانون تشکیل سازمان آموزش کشاورزی
+# قانون تشكيل سازمان آموزش كشاورزي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20220826215457 of https://rc.majlis.ir/fa/law/show/97273), <https://rc.majlis.ir/fa/law/show/97273>
-- Date: 1975-05-18 (approval day: تاریخ تصویب 1354/02/28 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-86836: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/86836>
+- Date: 1975-05-19 (approval day: مصوب 1354/02/29 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
 - Text layer: html
-- Units: 11
+- Units: 10

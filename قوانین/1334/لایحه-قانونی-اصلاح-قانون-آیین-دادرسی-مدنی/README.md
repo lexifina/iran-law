@@ -1,6 +1,6 @@
-# لایحه قانونی اصلاح قانون آیین دادرسی مدنی
+# لايحه قانوني اصلاح قانون آيين دادرسي مدني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171006184011 of http://rc.majlis.ir:80/fa/law/show/94763?), <https://rc.majlis.ir/fa/law/show/94763>
-- Date: 1955-07-24 (approval day: تاریخ تصویب 1334/05/01 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190307060007 of http://qavanin.ir:80/Law/TreeText/114151 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114151>
+- Date: 2000-04-09 (consolidated text: the page's time-slice list ends with «2_قانون آيين دادرسي دادگاههاي عمومي و انقلاب (در امور مدني)_1379/01/21»; dated by that latest incorporated amendment's approval day 1379/01/21 (Solar Hijri); original approval مصوب 1334/05/01 كميسيون مشترك مجلسين)
 - Text layer: html
-- Units: 123
+- Units: 117

@@ -1,6 +1,6 @@
-# قانون آیین دادرسی مدنی
+# قانون آيين دادرسي مدني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-04 capture 20210128134957 of https://rc.majlis.ir/fa/law/show/93368), <https://rc.majlis.ir/fa/law/show/93368>
-- Date: 1939-09-17 (approval day: تاریخ تصویب 1318/06/25 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. The source gives no Official Gazette publication day (laws take effect 15 days after publication, Civil Code art. 2), so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190605140902 of http://qavanin.ir:80/Law/TreeText/83464 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83464>
+- Date: 2000-04-09 (consolidated text: the page's time-slice list ends with «20_قانون آيين دادرسي دادگاههاي عمومي و انقلاب (در امور مدني)_1379/01/21»; dated by that latest incorporated amendment's approval day 1379/01/21 (Solar Hijri); original approval مصوب 1318/06/25 مجلس شوراي ملي)
 - Text layer: html
-- Units: 789
+- Units: 563

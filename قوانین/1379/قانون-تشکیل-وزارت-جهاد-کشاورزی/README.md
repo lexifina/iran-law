@@ -1,6 +1,6 @@
-# قانون تشكيل وزارت جهاد كشاورزي
+# قانون تشکیل وزارت جهاد کشاورزی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-85546: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/85546>
-- Date: 2000-12-26 (approval day: مصوب 1379/10/06 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20220706171715 of https://rc.majlis.ir/fa/law/show/93469), <https://rc.majlis.ir/fa/law/show/93469>
+- Date: 2000-12-26 (approval day: تاریخ تصویب 1379/10/06 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 15

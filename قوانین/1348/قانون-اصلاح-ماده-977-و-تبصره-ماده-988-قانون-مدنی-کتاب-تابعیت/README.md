@@ -1,6 +1,6 @@
-# قانون اصلاح ماده 977 و تبصره ماده 988 قانون مدني ( كتاب تابعيت)
+# قانون اصلاح ماده 977 و تبصره ماده 988 قانون مدنی ( کتاب تابعیت)
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-31886: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/31886>
-- Date: 1970-02-16 (approval day: مصوب 1348/11/27 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171014105324 of http://rc.majlis.ir:80/fa/law/show/96439), <https://rc.majlis.ir/fa/law/show/96439>
+- Date: 1970-02-16 (approval day: تاریخ تصویب 1348/11/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
 # ‌آيين نامه مربوط به شرايط و طرز استفاده از خانه هاي سازماني
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-129605: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/129605>
-- Date: 1985-01-09 (approval day: مصوب 1363/10/19 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190608154323 of http://www.qavanin.ir:80/Law/TreeText/129605 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/129605>
+- Date: 2001-09-02 (consolidated text: the page's time-slice list ends with «14_اصلاحيه آئين نامه مربوط به شرايط و طرز استفاده از خانه هاي سازماني_1380/06/11»; dated by that latest incorporated amendment's approval day 1380/06/11 (Solar Hijri); original approval مصوب 1363/10/19 هيات وزيران)
 - Text layer: html
-- Units: 14
+- Units: 12

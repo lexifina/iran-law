@@ -1,6 +1,6 @@
 # آيين‌نامه اجرايي ماده (134) قانون برنامه سوم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري اسلامي ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-101000: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/101000>
-- Date: 2001-03-17 (approval day: مصوب 1379/12/27 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190615160757 of http://qavanin.ir:80/Law/TreeText/101000 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/101000>
+- Date: 2003-01-08 (consolidated text: the page's time-slice list ends with «3_اصلاحيه آيين نامه اجرايي ماده 134 قانون برنامه سوم توسعه اقتصادي و اجتماعي جمهوري اسلامي ايران_1381/10/18»; dated by that latest incorporated amendment's approval day 1381/10/18 (Solar Hijri); original approval مصوب 1379/12/27 هيات وزيران)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 8

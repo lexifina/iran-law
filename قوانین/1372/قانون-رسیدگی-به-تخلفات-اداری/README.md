@@ -1,6 +1,6 @@
-# قانون رسيدگي به تخلفات اداري
+# قانون رسیدگی به تخلفات اداری
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Common Crawl CC-MAIN-2019-22 capture 20190524155025 of http://qavanin.ir/Law/TreeText/83454 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83454>
-- Date: 1993-11-28 (approval day: مصوب 1372/09/07 مجلس شوراي اسلامي (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-04 capture 20210115170722 of https://rc.majlis.ir/fa/law/show/92332), <https://rc.majlis.ir/fa/law/show/92332>
+- Date: 1993-12-14 (approval day: تاریخ تصویب 1372/09/23 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 25
+- Units: 27

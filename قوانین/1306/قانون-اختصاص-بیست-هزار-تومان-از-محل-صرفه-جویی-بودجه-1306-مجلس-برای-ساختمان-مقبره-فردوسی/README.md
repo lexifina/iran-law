@@ -1,0 +1,6 @@
+# قانون اختصاص بیست هزار تومان از محل صرفه جویی بودجه ۱۳۰۶ مجلس برای ساختمان مقبره فردوسی
+
+- Source: ویکی‌نبشته (Persian Wikisource) (copy) (copy: fa.wikisource.org page «قانون اختصاص بیست هزار تومان از محل صرفه‌جویی بودجه ۱۳۰۶ مجلس برای ساختمان مقبره فردوسی» revision 303725 (CC BY-SA 4.0 transcription; the law text itself is public): the MRC record 91580 has no archived copy and the live site serves a challenge), <https://fa.wikisource.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5_%D8%A8%DB%8C%D8%B3%D8%AA_%D9%87%D8%B2%D8%A7%D8%B1_%D8%AA%D9%88%D9%85%D8%A7%D9%86_%D8%A7%D8%B2_%D9%85%D8%AD%D9%84_%D8%B5%D8%B1%D9%81%D9%87%E2%80%8C%D8%AC%D9%88%DB%8C%DB%8C_%D8%A8%D9%88%D8%AF%D8%AC%D9%87_%DB%B1%DB%B3%DB%B0%DB%B6_%D9%85%D8%AC%D9%84%D8%B3_%D8%A8%D8%B1%D8%A7%DB%8C_%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86_%D9%85%D9%82%D8%A8%D8%B1%D9%87_%D9%81%D8%B1%D8%AF%D9%88%D8%B3%DB%8C>
+- Date: 1927-07-21 (approval day: تاریخ تصویب 1306/04/29 (Solar Hijri) in the MRC record rc.majlis.ir/fa/law/show/91580 (catalogue field); approving body: مصوبات مجلس شورا. Dated by the approval day; the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
 # قانون الحاق سازمان قضايي ارتش [سازمان قضائي نيروهاي مسلح جمهوري اسلامي ايران ] به دادگستري جمهوري اسلامي ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-87586: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/87586>
-- Date: 1981-11-01 (approval day: مصوب 1360/08/10 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190409101333 of http://www.qavanin.ir:80/Law/TreeText/87586 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/87586>
+- Date: 1990-01-16 (consolidated text: the page's time-slice list ends with «3_‌قانون اصلاح قانون دادرسي نيروهاي مسلح جمهوري اسلامي ايران مصوب 22/2/1364 و ماده واحده الحاق سازمان‌ قضايي ارتش به دادگستري مصوب 1/8/1360 و 1/4/1368_1368/10/26»; dated by that latest incorporated amendment's approval day 1368/10/26 (Solar Hijri); original approval مصوب 1360/08/10 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

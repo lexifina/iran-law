@@ -1,0 +1,6 @@
+# قانون تشخیص لزوم کارآموزی برای متقاضیان امر قضا
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20141110135351 of http://rc.majlis.ir:80/fa/law/show/91366), <https://rc.majlis.ir/fa/law/show/91366>
+- Date: 1987-06-30 (approval day: تاریخ تصویب 1366/04/09 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

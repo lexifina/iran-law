@@ -1,0 +1,6 @@
+# قانون اصلاح بند پ ماده 2 قانون استخدام کشوری
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170827101205 of http://rc.majlis.ir:80/fa/law/show/96552), <https://rc.majlis.ir/fa/law/show/96552>
+- Date: 1971-02-25 (approval day: تاریخ تصویب 1349/12/06 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون شهرداري
+# قانون شهرداری
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83412: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83412>
-- Date: 1955-07-03 (approval day: مصوب 1334/04/11 کمیسیون مشترک مجلسین (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210613235901 of https://rc.majlis.ir/fa/law/show/94737?keyword), <https://rc.majlis.ir/fa/law/show/94737>
+- Date: 1955-07-03 (approval day: تاریخ تصویب 1334/04/11 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 95
+- Units: 60

@@ -1,6 +1,6 @@
-# قانون‌ اصلاح‌ موادي‌ از قانون‌ برنامه‌ سوم‌ توسعه‌ اقتصادي‌، اجتماعي‌ و فرهنگي‌ جمهوري‌ اسلامي‌ ايران‌ و چگونگي‌ برقراري‌ و وصول‌ عوارض‌ و ساير وجوه‌ از توليدكنندگان‌ كالا، ارائه‌ دهندگان‌ خدمات‌ و كالاهاي‌ وارداتي
+# قانون اصلاح موادی از قانون برنامه سوم توسعه اقتصادی ،اجتماعی و فرهنگی جمهوری اسلامی ایران و چگونگی برقراری و وصول عوارض و سایر وجوه از تولید کنندگان کالا ،ارائه دهندگان خدمات و کالاهای وارداتی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-2579: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/2579>
-- Date: 2003-01-12 (approval day: مصوب 1381/10/22 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160408035919 of http://rc.majlis.ir:80/fa/law/show/97847), <https://rc.majlis.ir/fa/law/show/97847>
+- Date: 2003-01-12 (approval day: تاریخ تصویب 1381/10/22 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 10

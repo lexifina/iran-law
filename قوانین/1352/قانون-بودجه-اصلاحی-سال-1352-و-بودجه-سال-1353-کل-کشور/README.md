@@ -1,6 +1,6 @@
-# قانون بودجه اصلاحي سال 1352 و بودجه سال 1353 كل كشور
+# قانون بودجه اصلاحی سال 1352 و بودجه سال 1353 کل کشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83835: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83835>
-- Date: 1974-01-27 (approval day: مصوب 1352/11/07 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190620022532 of http://rc.majlis.ir:80/fa/law/show/97012), <https://rc.majlis.ir/fa/law/show/97012>
+- Date: 1974-01-27 (approval day: تاریخ تصویب 1352/11/07 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

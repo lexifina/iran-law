@@ -1,6 +1,6 @@
 # نظامنامه اجراء قانون ثبت شركت ها
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-174928: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/174928>
-- Date: 1931-06-07 (approval day: مصوب 1310/03/16 وزیر عدلیه (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190611224936 of http://www.qavanin.ir:80/Law/TreeText/174928 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/174928>
+- Date: 1940-05-23 (consolidated text: the page's time-slice list ends with «9_آئين‌نامه مترجمين رسمي_1319/03/02»; dated by that latest incorporated amendment's approval day 1319/03/02 (Solar Hijri); original approval مصوب 1310/03/16 وزير عدليه)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 27

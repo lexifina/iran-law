@@ -1,6 +1,6 @@
 # اصلاح تبصره 2 الحاقي به ماده 6 آيين نامه اعطايي تسهيلات بانكي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-96499: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/96499>
-- Date: 1991-06-26 (approval day: مصوب 1370/04/05 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190218193211 of http://qavanin.ir:80/Law/TreeText/96499 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/96499>
+- Date: 1991-07-15 (consolidated text: the page's time-slice list ends with «2_نامه اصلاحي اصلاح تبصره 2 الحاقي به ماده 6 آيين نامه اعطايي تسهيلات بانكي_1370/04/24»; dated by that latest incorporated amendment's approval day 1370/04/24 (Solar Hijri); original approval مصوب 1370/04/05 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

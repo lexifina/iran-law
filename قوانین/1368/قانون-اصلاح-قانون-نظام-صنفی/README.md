@@ -1,0 +1,6 @@
+# قانون اصلاح قانون نظام صنفی مصوب 1359.4.13 شورای انقلاب جمهوری اسلامی ایران
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160406202407 of http://rc.majlis.ir:80/fa/law/show/91685), <https://rc.majlis.ir/fa/law/show/91685>
+- Date: 1989-05-21 (approval day: تاریخ تصویب 1368/02/31 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: 11

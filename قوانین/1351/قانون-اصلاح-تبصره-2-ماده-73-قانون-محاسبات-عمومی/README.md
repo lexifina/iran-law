@@ -1,0 +1,6 @@
+# قانون اصلاح تبصره 2 ماده 73 قانون محاسبات عمومی مصوب 1349
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170511102944 of http://rc.majlis.ir:80/fa/law/show/96831), <https://rc.majlis.ir/fa/law/show/96831>
+- Date: 1972-06-28 (approval day: تاریخ تصویب 1351/04/07 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

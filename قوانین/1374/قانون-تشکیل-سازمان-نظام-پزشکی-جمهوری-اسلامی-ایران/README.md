@@ -1,6 +1,6 @@
 # قانون تشكيل سازمان نظام پزشكي جمهوري اسلامي ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83411: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83411>
-- Date: 1996-01-10 (approval day: مصوب 1374/10/20 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190721081834 of http://qavanin.ir:80/Law/TreeText/83411 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83411>
+- Date: 2004-11-06 (consolidated text: the page's time-slice list ends with «3_قانون سازمان نظام پزشكي جمهوري اسلامي ايران_1383/08/16»; dated by that latest incorporated amendment's approval day 1383/08/16 (Solar Hijri); original approval مصوب 1374/10/20 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 31

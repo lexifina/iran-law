@@ -1,0 +1,6 @@
+# قانون دريائي
+
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83588: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83588>
+- Date: 1964-09-20 (approval day: مصوب 1343/06/29 کمیسیون مشترک مجلسین (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Text layer: html
+- Units: full text (no article headings found)

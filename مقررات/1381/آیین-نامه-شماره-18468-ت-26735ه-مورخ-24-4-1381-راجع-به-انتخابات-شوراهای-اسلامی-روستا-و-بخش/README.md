@@ -1,0 +1,6 @@
+# آيين نامه شماره 18468/ت 26735هـ مورخ 24 /4 /1381 راجع به انتخابات شوراهاي اسلامي روستا و بخش
+
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-103782: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/103782>
+- Date: 2002-07-07 (approval day: مصوب 1381/04/16 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Text layer: html
+- Units: full text (no article headings found)

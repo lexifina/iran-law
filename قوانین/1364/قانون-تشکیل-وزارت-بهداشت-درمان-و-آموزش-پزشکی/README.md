@@ -1,6 +1,6 @@
-# قانون تشكيل وزارت بهداشت ، درمان و آموزش پزشكي
+# قانون تشکیل وزارت بهداشت، درمان و آموزش پزشکی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-84441: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/84441>
-- Date: 1985-10-01 (approval day: مصوب 1364/07/09 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171012045913 of http://rc.majlis.ir:80/fa/law/show/91112), <https://rc.majlis.ir/fa/law/show/91112>
+- Date: 1985-10-01 (approval day: تاریخ تصویب 1364/07/09 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 17

@@ -1,6 +1,6 @@
-# قانون تجارت الكترونيكي
+# قانون تجارت الکترونیکی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20230202052522 of https://qavanin.ir/Law/TreeText/86054 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/86054>
-- Date: 2004-01-07 (approval day: مصوب 1382/10/17 مجلس شوراي اسلامي (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-21 capture 20210508044332 of https://rc.majlis.ir/fa/law/show/93997), <https://rc.majlis.ir/fa/law/show/93997>
+- Date: 2004-01-07 (approval day: تاریخ تصویب 1382/10/17 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 70
+- Units: 80

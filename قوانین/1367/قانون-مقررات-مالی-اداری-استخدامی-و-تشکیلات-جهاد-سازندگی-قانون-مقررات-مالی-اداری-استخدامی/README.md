@@ -1,6 +1,6 @@
 # قانون مقررات مالي ، اداري استخدامي و تشكيلات جهاد سازندگي [قانون مقررات مالي، اداري، استخدامي وزارت جهاد كشاورزي]
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83607: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83607>
-- Date: 1988-04-12 (approval day: مصوب 1367/01/23 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725065750 of http://qavanin.ir:80/Law/TreeText/83607 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83607>
+- Date: 2000-10-04 (consolidated text: the page's time-slice list ends with «6_تصويبنامه در خصوص تبصره (1) ماده(26) اصلاحي قانون مقررات مالي، اداري، استخدامي، و تشكيلات جهاد سازندگي- مصوب 1375_1379/07/13»; dated by that latest incorporated amendment's approval day 1379/07/13 (Solar Hijri); original approval مصوب 1367/01/23 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 16

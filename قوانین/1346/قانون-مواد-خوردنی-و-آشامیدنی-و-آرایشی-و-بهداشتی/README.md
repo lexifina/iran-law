@@ -1,6 +1,6 @@
-# قانون مواد خوردنی و آشامیدنی و آرایشی و بهداشتی
+# قانون مواد خوردني و آشاميدني و آرايشي و بهداشتي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160511132412 of http://rc.majlis.ir:80/fa/law/show/96094), <https://rc.majlis.ir/fa/law/show/96094>
-- Date: 1967-07-13 (approval day: تاریخ تصویب 1346/04/22 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190719182057 of http://qavanin.ir:80/Law/TreeText/84052 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/84052>
+- Date: 1968-06-15 (consolidated text: the page's time-slice list ends with «5_آيين نامه اجرايي ماده 8 و ماده 9 قانون مواد خوردني و آشاميدني و آرايشي و بهداشتي_1347/03/25»; dated by that latest incorporated amendment's approval day 1347/03/25 (Solar Hijri); original approval مصوب 1346/04/22 مجلس شوراي ملي)
 - Text layer: html
-- Units: 18
+- Units: 16

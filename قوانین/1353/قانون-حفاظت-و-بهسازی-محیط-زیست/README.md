@@ -1,6 +1,6 @@
 # قانون حفاظت و بهسازي محيط زيست
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83638: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83638>
-- Date: 1974-06-18 (approval day: مصوب 1353/03/28 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190428213726 of http://qavanin.ir:80/Law/TreeText/83638 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83638>
+- Date: 1994-03-14 (consolidated text: the page's time-slice list ends with «7_آئين نامه نحوه استفاده از زمين و منابع ملي در مناطق آزاد تجاري ـ صنعتي جمهوري اسلامي ايران_1372/12/23»; dated by that latest incorporated amendment's approval day 1372/12/23 (Solar Hijri); original approval مصوب 1353/03/28 مجلس شوراي ملي)
 - Text layer: html
 - Units: 21

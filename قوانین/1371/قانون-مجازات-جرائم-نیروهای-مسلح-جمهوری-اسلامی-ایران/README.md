@@ -1,6 +1,6 @@
-# قانون مجازات جرائم نيروهاي مسلح جمهوري اسلامي ايران
+# قانون مجازات جرائم نیروهای مسلح جمهوری اسلامی ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83531: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83531>
-- Date: 1992-08-09 (approval day: مصوب 1371/05/18 کمیسیون امور قضایی و حقوقی مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160407235518 of http://rc.majlis.ir:80/fa/law/show/92069?), <https://rc.majlis.ir/fa/law/show/92069>
+- Date: 1992-08-09 (approval day: تاریخ تصویب 1371/05/18 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 96

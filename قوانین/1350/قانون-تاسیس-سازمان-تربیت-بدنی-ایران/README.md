@@ -1,6 +1,6 @@
-# ‌قانون تأسيس سازمان تربيت بدني ايران
+# قانون تأسیس سازمان تربیت بدنی ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-84108: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/84108>
-- Date: 1971-06-13 (approval day: مصوب 1350/03/23 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160406222636 of http://rc.majlis.ir:80/fa/law/show/96619), <https://rc.majlis.ir/fa/law/show/96619>
+- Date: 1971-06-13 (approval day: تاریخ تصویب 1350/03/23 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 22

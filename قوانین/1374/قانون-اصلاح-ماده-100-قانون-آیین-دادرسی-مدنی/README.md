@@ -1,6 +1,6 @@
-# قانون اصلاح ماده 100 قانون آیین دادرسی مدنی مصوب 1318
+# قانون اصلاح ماده 100 قانون آيين دادرسي مدني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171006175917 of http://rc.majlis.ir:80/fa/law/show/90457?), <https://rc.majlis.ir/fa/law/show/90457>
-- Date: 1995-07-16 (approval day: تاریخ تصویب 1374/04/25 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190307062018 of http://qavanin.ir:80/Law/TreeText/83966 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83966>
+- Date: 2000-04-09 (consolidated text: the page's time-slice list ends with «2_قانون آيين دادرسي دادگاههاي عمومي و انقلاب (در امور مدني)_1379/01/21»; dated by that latest incorporated amendment's approval day 1379/01/21 (Solar Hijri); original approval مصوب 1374/04/25 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

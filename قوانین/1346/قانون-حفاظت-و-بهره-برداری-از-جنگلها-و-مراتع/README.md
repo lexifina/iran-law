@@ -1,6 +1,6 @@
-# قانون حفاظت و بهره برداری از جنگلها و مراتع
+# قانون حفاظت و بهره‌‌ برداري از جنگلها و مراتع
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-21 capture 20210507015943 of https://rc.majlis.ir/fa/law/show/96108), <https://rc.majlis.ir/fa/law/show/96108>
-- Date: 1967-08-16 (approval day: تاریخ تصویب 1346/05/25 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190712165411 of http://qavanin.ir:80/Law/TreeText/83427 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83427>
+- Date: 1994-03-14 (consolidated text: the page's time-slice list ends with «20_آئين نامه نحوه استفاده از زمين و منابع ملي در مناطق آزاد تجاري ـ صنعتي جمهوري اسلامي ايران_1372/12/23»; dated by that latest incorporated amendment's approval day 1372/12/23 (Solar Hijri); original approval مصوب 1346/05/25 مجلس شوراي ملي)
 - Text layer: html
-- Units: 67
+- Units: 45

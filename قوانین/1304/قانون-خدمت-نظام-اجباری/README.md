@@ -1,0 +1,6 @@
+# قانون خدمت نظام اجباری #
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20220327060338 of https://rc.majlis.ir/fa/law/show/91073), <https://rc.majlis.ir/fa/law/show/91073>
+- Date: 1925-06-06 (approval day: تاریخ تصویب 1304/03/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

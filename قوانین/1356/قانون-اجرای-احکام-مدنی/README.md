@@ -1,6 +1,6 @@
-# قانون اجراي احكام مدني
+# قانون اجرای احکام مدنی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83430: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83430>
-- Date: 1977-10-23 (approval day: مصوب 1356/08/01 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20210501054649 of https://rc.majlis.ir/fa/law/show/97591), <https://rc.majlis.ir/fa/law/show/97591>
+- Date: 1977-10-23 (approval day: تاریخ تصویب 1356/08/01 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 125
+- Units: 180

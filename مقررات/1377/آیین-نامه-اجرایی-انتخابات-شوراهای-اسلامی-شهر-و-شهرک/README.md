@@ -1,6 +1,6 @@
 # آيين نامه اجرايي انتخابات شوراهاي اسلامي شهر و شهرك
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-95207: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/95207>
-- Date: 1998-12-20 (approval day: مصوب 1377/09/29 نمایندگان ویژه رئیس جمهور (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20181128181033 of http://qavanin.ir:80/Law/TreeText/95207 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/95207>
+- Date: 2001-03-11 (consolidated text: the page's time-slice list ends with «3_‌اصلاحيه آيين‌نامه اجرايي انتخابات شوراهاي اسلامي شهر و شهرك_1379/12/21»; dated by that latest incorporated amendment's approval day 1379/12/21 (Solar Hijri); original approval مصوب 1377/09/29 نمايندگان ويژه رئيس جمهور)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 79

@@ -1,6 +1,6 @@
-# قانون توزيع عادلانه آب
+# قانون توزیع عادلانه آب
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83354: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83354>
-- Date: 1983-03-07 (approval day: مصوب 1361/12/16 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20220406052431 of https://rc.majlis.ir/fa/law/show/90679), <https://rc.majlis.ir/fa/law/show/90679>
+- Date: 1983-03-07 (approval day: تاریخ تصویب 1361/12/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 52

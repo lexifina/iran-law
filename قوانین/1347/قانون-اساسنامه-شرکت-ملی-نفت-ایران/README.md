@@ -1,6 +1,6 @@
-# قانون اساسنامه شركت ملي نفت ايران
+# قانون اساسنامه شرکت ملی نفت ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-114640: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/114640>
-- Date: 1968-05-05 (approval day: مصوب 1347/02/15 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20191205095512 of http://rc.majlis.ir:80/fa/law/show/96198), <https://rc.majlis.ir/fa/law/show/96198>
+- Date: 1968-05-05 (approval day: تاریخ تصویب 1347/02/15 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 64

@@ -1,0 +1,6 @@
+# قانون اجازه استخدام 4 نفر گوینده زبان عربی و 3 نفر گوینده زبان اردو
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190618034905 of http://rc.majlis.ir:80/fa/law/show/95748), <https://rc.majlis.ir/fa/law/show/95748>
+- Date: 1965-02-18 (approval day: تاریخ تصویب 1343/11/29 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

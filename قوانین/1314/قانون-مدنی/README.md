@@ -1,6 +1,6 @@
-# قانون مدنی
+# قانون مدني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210616110601 of https://rc.majlis.ir/fa/law/show/92778), <https://rc.majlis.ir/fa/law/show/92778>
-- Date: 1935-04-10 (approval day: تاریخ تصویب 1314/01/20 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Common Crawl CC-MAIN-2021-10 capture 20210304083205 of http://qavanin.ir/Law/TreeText/178971 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/178971>
+- Date: 1935-10-31 (approval day: مصوب 1314/08/08 مجلس شوراي ملي (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 1335
+- Units: 1273

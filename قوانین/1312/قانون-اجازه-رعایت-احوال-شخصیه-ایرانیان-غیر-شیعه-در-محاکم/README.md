@@ -1,6 +1,6 @@
-# قانون اجازه رعايت احوال شخصيه ايرانيان غير شيعه در محاكم
+# قانون اجازه رعایت احوال شخصیه ایرانیان غیر شیعه در محاکم
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-84821: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/84821>
-- Date: 1933-07-22 (approval day: مصوب 1312/04/31 کمیسیون مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161129142151 of http://rc.majlis.ir:80/fa/law/show/90476), <https://rc.majlis.ir/fa/law/show/90476>
+- Date: 1933-07-22 (approval day: تاریخ تصویب 1312/04/31 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون بخش تعاوني اقتصاد جمهوري اسلامي ايران
+# قانون بخش تعاونی اقتصاد جمهوری اسلامی ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-186631: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/186631>
-- Date: 1991-09-04 (approval day: مصوب 1370/06/13 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170310092101 of http://rc.majlis.ir:80/fa/law/show/91933?), <https://rc.majlis.ir/fa/law/show/91933>
+- Date: 1991-09-04 (approval day: تاریخ تصویب 1370/06/13 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 48
+- Units: 71

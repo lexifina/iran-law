@@ -1,6 +1,6 @@
-# قانون تأمين اجتماعي
+# قانون تأمین اجتماعی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20230209085915 of https://qavanin.ir/Law/TreeText/83380 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83380>
-- Date: 1975-06-24 (approval day: مصوب 1354/04/03 مجلس شوراي ملي (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210411130501 of https://rc.majlis.ir/fa/law/show/97316?keyword=%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D9%85%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA), <https://rc.majlis.ir/fa/law/show/97316>
+- Date: 1975-06-24 (approval day: تاریخ تصویب 1354/04/03 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 65
+- Units: 118

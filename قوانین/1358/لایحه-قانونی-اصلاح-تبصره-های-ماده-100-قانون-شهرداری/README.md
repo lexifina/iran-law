@@ -1,6 +1,6 @@
-# لايحه قانوني اصلاح تبصره هاي ماده 100 قانون شهرداري
+# لایحه قانونی اصلاح تبصره های ماده 100 قانون شهرداری
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20200629175755 of http://qavanin.ir:80/Law/TreeText/87023 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/87023>
-- Date: 1979-09-18 (approval day: مصوب 1358/06/27 شوراي انقلاب جمهوري اسلامي ايران (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160912152235 of http://rc.majlis.ir:80/fa/law/show/98260), <https://rc.majlis.ir/fa/law/show/98260>
+- Date: 1979-09-18 (approval day: تاریخ تصویب 1358/06/27 (Solar Hijri) in the MRC record; approving body: مصوبات شورای انقلاب. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون توزیع عادلانه آب
+# قانون توزيع عادلانه آب
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20220406052431 of https://rc.majlis.ir/fa/law/show/90679), <https://rc.majlis.ir/fa/law/show/90679>
-- Date: 1983-03-07 (approval day: تاریخ تصویب 1361/12/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190522211240 of http://qavanin.ir:80/Law/TreeText/83354 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83354>
+- Date: 2002-02-16 (consolidated text: the page's time-slice list ends with «7_قانون تنظيم بخشي از مقررات مالي دولت_1380/11/27»; dated by that latest incorporated amendment's approval day 1380/11/27 (Solar Hijri); original approval مصوب 1361/12/16 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 52

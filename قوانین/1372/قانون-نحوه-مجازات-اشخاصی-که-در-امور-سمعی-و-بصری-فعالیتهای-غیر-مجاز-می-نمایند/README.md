@@ -1,0 +1,6 @@
+# قانون نحوه مجازات اشخاصی که در امور سمعی و بصری فعالیتهای غیر مجاز می نمایند
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160407113720 of http://rc.majlis.ir:80/fa/law/show/92366), <https://rc.majlis.ir/fa/law/show/92366>
+- Date: 1994-02-13 (approval day: تاریخ تصویب 1372/11/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: 5

@@ -1,6 +1,6 @@
-# قانون تاسيس سازمان گسترش و نوسازي صنايع ايران
+# قانون تأسیس سازمان گسترش و نوسازی صنایع ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83433: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83433>
-- Date: 1967-07-17 (approval day: مصوب 1346/04/26 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171005204345 of http://rc.majlis.ir:80/fa/law/show/96103), <https://rc.majlis.ir/fa/law/show/96103>
+- Date: 1967-07-17 (approval day: تاریخ تصویب 1346/04/26 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 8

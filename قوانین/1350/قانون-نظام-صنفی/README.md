@@ -1,6 +1,6 @@
-# قانون نظام صنفي
+# قانون نظام صنفی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-86433: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/86433>
-- Date: 1971-06-06 (approval day: مصوب 1350/03/16 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161013235634 of http://rc.majlis.ir:80/fa/law/show/96611?), <https://rc.majlis.ir/fa/law/show/96611>
+- Date: 1971-06-06 (approval day: تاریخ تصویب 1350/03/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 53
+- Units: 65

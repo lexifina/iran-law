@@ -1,6 +1,6 @@
 # اساسنامه شركت سهامي ساختمان سد و تاسيسات آبياري
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-114776: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/114776>
-- Date: 1966-06-15 (approval day: مصوب 1345/03/25 کمیسیون مجلس سنا (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190214105156 of http://qavanin.ir:80/Law/TreeText/114776 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114776>
+- Date: 1978-02-15 (consolidated text: the page's time-slice list ends with «2_الحاق يك تبصره بماده 6 اساسنامه شركت سهامي ساختمان سد و تأسيسات آبياري مصوب 9 تير ماه 1345(2525 شاهنشاهي)_1356/11/26»; dated by that latest incorporated amendment's approval day 1356/11/26 (Solar Hijri); original approval مصوب 1345/03/25 كميسيون مجلس سنا)
 - Text layer: html
 - Units: 29

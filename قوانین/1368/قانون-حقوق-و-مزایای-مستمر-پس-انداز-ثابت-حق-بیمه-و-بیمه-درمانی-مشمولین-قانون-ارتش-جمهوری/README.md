@@ -1,6 +1,6 @@
-# ‌قانون حقوق و مزاياي مستمر، پس‌انداز ثابت، حق بيمه و بيمه درماني مشمولين قانون ارتش جمهوري اسلامي ايران
+# قانون حقوق و مزایای مستمر، پس انداز ثابت، حق بیمه و بیمه درمانی مشمولین قانون ارتش جمهوری اسلامی ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83620: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83620>
-- Date: 1990-01-17 (approval day: مصوب 1368/10/27 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161110053957 of http://rc.majlis.ir:80/fa/law/show/91749), <https://rc.majlis.ir/fa/law/show/91749>
+- Date: 1990-01-17 (approval day: تاریخ تصویب 1368/10/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 15
+- Units: 24

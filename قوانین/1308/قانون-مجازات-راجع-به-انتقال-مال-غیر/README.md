@@ -1,6 +1,6 @@
-# قانون مجازات راجع به انتقال مال غير
+# قانون مجازات راجع به انتقال مال غیر
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-111639: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/111639>
-- Date: 1929-03-25 (approval day: مصوب 1308/01/05 کمیسیون مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210417153753 of https://rc.majlis.ir/fa/law/show/91864), <https://rc.majlis.ir/fa/law/show/91864>
+- Date: 1929-03-25 (approval day: تاریخ تصویب 1308/01/05 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 9
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون اداره تصفیه امور ورشکستگی
+# قانون اداره تصفيه امور ورشكستگي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180220020021 of http://rc.majlis.ir:80/fa/law/show/93364), <https://rc.majlis.ir/fa/law/show/93364>
-- Date: 1939-07-16 (approval day: تاریخ تصویب 1318/04/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190704095046 of http://www.qavanin.ir:80/Law/TreeText/84845 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/84845>
+- Date: 1956-01-24 (consolidated text: the page's time-slice list ends with «4_قانون مربوط باصلاح قانون هزينه هاي دادگستري و ثبت و حق تمبر و پروانه و تعيين اشل حقوق قضات دادگستري_1334/11/03»; dated by that latest incorporated amendment's approval day 1334/11/03 (Solar Hijri); original approval مصوب 1318/04/24 مجلس شوراي ملي)
 - Text layer: html
-- Units: 60
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون تشکیل ایالات و ولایات و دستورالعمل حکام
+# قانون تشكيل ايالات و ولايات و دستورالعمل حكام
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-10 capture 20210301034209 of https://rc.majlis.ir/fa/law/show/90101), <https://rc.majlis.ir/fa/law/show/90101>
-- Date: 1907-12-19 (approval day: تاریخ تصویب 1286/09/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. The source gives no Official Gazette publication day (laws take effect 15 days after publication, Civil Code art. 2), so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190707064728 of http://qavanin.ir:80/Law/TreeText/85504 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85504>
+- Date: 1937-11-07 (consolidated text: the page's time-slice list ends with «2_قانون تقسيمات كشور و وظايف فرمانداران و بخشداران_1316/08/16»; dated by that latest incorporated amendment's approval day 1316/08/16 (Solar Hijri); original approval مصوب 1286/09/26 مجلس شوراي ملي)
 - Text layer: html
 - Units: 433

@@ -1,6 +1,6 @@
 # آيين ‏نامه راهنمائي و رانندگي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-165286: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/165286>
-- Date: 1968-05-08 (approval day: مصوب 1347/02/18 وزیر دادگستری_ وزیر کشور (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190605040902 of http://www.qavanin.ir:80/Law/TreeText/165286 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/165286>
+- Date: 1998-12-16 (consolidated text: the page's time-slice list ends with «23_اصلاح بند 16 ماده 144 آيين نامه راهنمايي و رانندگي_1377/09/25»; dated by that latest incorporated amendment's approval day 1377/09/25 (Solar Hijri); original approval مصوب 1347/02/18 وزير دادگستري_ وزير كشور)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 145

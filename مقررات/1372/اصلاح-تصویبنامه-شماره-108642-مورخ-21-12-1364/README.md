@@ -1,6 +1,6 @@
 # اصلاح تصويبنامه شماره 108642 مورخ 21 /12 /1364
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-92889: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/92889>
-- Date: 1994-02-13 (approval day: مصوب 1372/11/24 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190321094451 of http://www.qavanin.ir:80/Law/TreeText/92889 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/92889>
+- Date: 1996-09-01 (consolidated text: the page's time-slice list ends with «4_اصلاح تصويبنامه شماره 58604/ت329هـ مورخ 30/11/1372 _1375/06/11»; dated by that latest incorporated amendment's approval day 1375/06/11 (Solar Hijri); original approval مصوب 1372/11/24 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

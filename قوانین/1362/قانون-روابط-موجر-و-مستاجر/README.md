@@ -1,6 +1,6 @@
 # قانون روابط موجر و مستأجر
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83773: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83773>
-- Date: 1983-05-03 (approval day: مصوب 1362/02/13 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180311095753 of http://rc.majlis.ir:80/fa/law/show/90715?keyword=%D8%B1%D9%88%D8%A7%D8%A8%D8%B7+%D9%85%D9%88%D8%AC%D8%B1+%D9%88+%D9%85%D8%B3%D8%AA%D8%A7%D8%AC%D8%B1), <https://rc.majlis.ir/fa/law/show/90715>
+- Date: 1983-05-03 (approval day: تاریخ تصویب 1362/02/13 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 15

@@ -1,6 +1,6 @@
 # قانون تبديل شوراي سرپرستي زندانها و اقدامات تأميني و تربيتي كشور به "‌سازمان زندانها و اقدامات تأميني و تربيتي‌ كشور"
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83778: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83778>
-- Date: 1986-01-26 (approval day: مصوب 1364/11/06 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190628112201 of http://www.qavanin.ir:80/Law/TreeText/83778 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83778>
+- Date: 1991-11-27 (consolidated text: the page's time-slice list ends with «2_تفسير قانوني در خصوص تعيين ساختمانهاي مشمول ماده 5 قانون تبديل شوراي سرپرستي زندانها و اقدامات تأميني و تربيتي كشور به سازمان زندانها و اقدامات تأميني و تربيتي كشور_1370/09/06»; dated by that latest incorporated amendment's approval day 1370/09/06 (Solar Hijri); original approval مصوب 1364/11/06 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 4

@@ -1,0 +1,6 @@
+# تعرفه حق آزمایش مواد غذایی و بهداشتی از نظر میکرب شناسی
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170828011636 of http://rc.majlis.ir:80/fa/law/show/96380), <https://rc.majlis.ir/fa/law/show/96380>
+- Date: 1969-07-03 (approval day: تاریخ تصویب 1348/04/12 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

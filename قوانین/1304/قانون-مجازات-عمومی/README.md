@@ -1,6 +1,6 @@
-# قانون مجازات عمومي
+# قانون مجازات عمومی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83695: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83695>
-- Date: 1926-01-13 (approval day: مصوب 1304/10/23 کمیسیون مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210411220139 of https://rc.majlis.ir/fa/law/show/91023), <https://rc.majlis.ir/fa/law/show/91023>
+- Date: 1926-01-27 (approval day: تاریخ تصویب 1304/11/07 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 299
+- Units: 11

@@ -1,6 +1,6 @@
 # قانون الحاق دو تبصره به ماده (31) قانون خدمت وظيفه عمومي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83807: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83807>
-- Date: 1997-06-08 (approval day: مصوب 1376/03/18 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072252 of http://qavanin.ir:80/Law/TreeText/83807 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83807>
+- Date: 1998-05-20 (consolidated text: the page's time-slice list ends with «3_قانون الحاق يك تبصره به ماده (31) قانون خدمت وظيفه عمومي مصوب 1363_1377/02/30»; dated by that latest incorporated amendment's approval day 1377/02/30 (Solar Hijri); original approval مصوب 1376/03/18 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون اراضی شهری
+# ‌قانون اراضي شهري
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160510160231 of http://rc.majlis.ir:80/fa/law/show/90531), <https://rc.majlis.ir/fa/law/show/90531>
-- Date: 1982-03-18 (approval day: تاریخ تصویب 1360/12/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072257 of http://qavanin.ir:80/Law/TreeText/83882 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83882>
+- Date: 1987-09-13 (consolidated text: the page's time-slice list ends with «9_قانون زمين شهري_1366/06/22»; dated by that latest incorporated amendment's approval day 1366/06/22 (Solar Hijri); original approval مصوب 1360/12/27 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 17
+- Units: 8

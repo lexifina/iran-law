@@ -1,6 +1,6 @@
 # آيين نامه اجرايي قانون ترويج تغذيه با شير مادر و حمايت از مادران در دوران شير دهي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-88390: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/88390>
-- Date: 1996-12-11 (approval day: مصوب 1375/09/21 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190627030906 of http://qavanin.ir:80/Law/TreeText/88390 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/88390>
+- Date: 2004-12-29 (consolidated text: the page's time-slice list ends with «3_اصلاح آيين نامه اجرايي قانون ترويج تغذيه با شير مادر و حمايت از مادران در دوران شيردهي_1383/10/09»; dated by that latest incorporated amendment's approval day 1383/10/09 (Solar Hijri); original approval مصوب 1375/09/21 هيات وزيران)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 12

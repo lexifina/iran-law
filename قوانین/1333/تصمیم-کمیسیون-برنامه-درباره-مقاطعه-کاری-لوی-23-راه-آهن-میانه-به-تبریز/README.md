@@ -1,0 +1,6 @@
+# تصمیم کمیسیون برنامه درباره مقاطعه کاری لوی 23 راه آهن میانه به تبریز
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170910085026 of http://rc.majlis.ir:80/fa/law/show/94511?), <https://rc.majlis.ir/fa/law/show/94511>
+- Date: 1954-06-02 (approval day: تاریخ تصویب 1333/03/12 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون اصلاح موادي از قانون مدني
+# قانون اصلاح موادی از قانون مدنی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-1311: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/1311>
-- Date: 1991-11-05 (approval day: مصوب 1370/08/14 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20200929135951 of https://rc.majlis.ir/fa/law/show/91969), <https://rc.majlis.ir/fa/law/show/91969>
+- Date: 1991-11-05 (approval day: تاریخ تصویب 1370/08/14 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 29
+- Units: 30

@@ -1,6 +1,6 @@
 # قانون مربوط باصلاح قانون هزينه هاي دادگستري و ثبت و حق تمبر و پروانه و تعيين اشل حقوق قضات دادگستري
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-114525: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/114525>
-- Date: 1956-01-24 (approval day: مصوب 1334/11/03 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190307060009 of http://qavanin.ir:80/Law/TreeText/114525 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114525>
+- Date: 2000-04-09 (consolidated text: the page's time-slice list ends with «4_قانون آيين دادرسي دادگاههاي عمومي و انقلاب (در امور مدني)_1379/01/21»; dated by that latest incorporated amendment's approval day 1379/01/21 (Solar Hijri); original approval مصوب 1334/11/03 مجلس شوراي ملي)
 - Text layer: html
 - Units: 6

@@ -1,6 +1,6 @@
-# قانون روابط مالک و مستأجر
+# قانون روابط مالك و مستاجر
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180220125548 of http://rc.majlis.ir:80/fa/law/show/95216), <https://rc.majlis.ir/fa/law/show/95216>
-- Date: 1960-05-31 (approval day: تاریخ تصویب 1339/03/10 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190430060135 of http://www.qavanin.ir:80/Law/TreeText/114181 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114181>
+- Date: 1974-02-18 (consolidated text: the page's time-slice list ends with «3_قانون تعديل و تثبيت اجاره بها_1352/11/29»; dated by that latest incorporated amendment's approval day 1352/11/29 (Solar Hijri); original approval مصوب 1339/03/10 كميسيون مشترك مجلسين)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
 # تصويبنامه راجع به بهاي اراضي در كليه شهرهاي مشمول ماده 2 قانون نوسازي و عمران شهري
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-97638: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/97638>
-- Date: 1990-10-07 (approval day: مصوب 1369/07/15 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190602063835 of http://qavanin.ir:80/Law/TreeText/97638 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/97638>
+- Date: 1991-01-06 (consolidated text: the page's time-slice list ends with «2_تصويبنامه راجع به بهاي اراضي و ساختمانها در كليه شهرهاي مشمول ماده 2 قانون نوسازي و عمران شهري_1369/10/16»; dated by that latest incorporated amendment's approval day 1369/10/16 (Solar Hijri); original approval مصوب 1369/07/15 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

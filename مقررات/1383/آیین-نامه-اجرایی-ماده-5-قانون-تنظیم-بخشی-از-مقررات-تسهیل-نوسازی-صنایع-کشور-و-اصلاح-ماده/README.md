@@ -1,0 +1,6 @@
+# آيين ‌نامه اجرايي ماده (5) قانون تنظيم بخشي از مقررات تسهيل نوسازي صنايع كشور و اصلاح ماده (113) قانون برنامه سوم توسعه اقتصادي،اجتماعي و فرهنگي جمهوري اسلامي ايران
+
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-106766: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/106766>
+- Date: 2004-03-28 (approval day: مصوب 1383/01/09 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Text layer: html
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون تعرفه گمرکی
+# قانون تعرفه گمركي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20140717093806 of http://rc.majlis.ir:80/fa/law/show/93146), <https://rc.majlis.ir/fa/law/show/93146>
-- Date: 1936-05-21 (approval day: تاریخ تصویب 1315/02/31 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190312073129 of http://qavanin.ir:80/Law/TreeText/112534 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/112534>
+- Date: 1943-10-24 (consolidated text: the page's time-slice list ends with «4_قانون پيمان بازرگاني بين دولت شاهنشاهي ايران و دولت كشورهاي متحدۀ آمريكا_1322/08/01»; dated by that latest incorporated amendment's approval day 1322/08/01 (Solar Hijri); original approval مصوب 1315/02/31 مجلس شوراي ملي)
 - Text layer: html
-- Units: 8
+- Units: 7

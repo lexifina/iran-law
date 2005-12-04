@@ -1,6 +1,6 @@
 # قانون مربوط به مواد روان گردان( پسيكوتروپ )
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-86194: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/86194>
-- Date: 1975-04-28 (approval day: مصوب 1354/02/08 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190721081407 of http://qavanin.ir:80/Law/TreeText/86194 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/86194>
+- Date: 2005-12-04 (consolidated text: the page's time-slice list ends with «3_تصويب نامه راجع به فهرست هاي چهارگانه اقلام به روز شده مواد روانگردان _1384/09/13»; dated by that latest incorporated amendment's approval day 1384/09/13 (Solar Hijri); original approval مصوب 1354/02/08 مجلس شوراي ملي)
 - Text layer: html
 - Units: 12

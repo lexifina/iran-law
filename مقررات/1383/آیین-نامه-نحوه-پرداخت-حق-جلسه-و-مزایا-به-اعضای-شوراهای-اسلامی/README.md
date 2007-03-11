@@ -1,6 +1,6 @@
 # آيين ‌نامه نحوه پرداخت حق‌ جلسه و مزايا به اعضاي شوراهاي اسلامي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-108397: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/108397>
-- Date: 2005-01-26 (approval day: مصوب 1383/11/07 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20181128175727 of http://qavanin.ir:80/Law/TreeText/108397 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/108397>
+- Date: 2007-03-11 (consolidated text: the page's time-slice list ends with «3_اصلاح ماده (9) آيين نامه نحوه پرداخت حق جلسه و مزايا به اعضاي شوراهاي اسلامي كشور_1385/12/20»; dated by that latest incorporated amendment's approval day 1385/12/20 (Solar Hijri); original approval مصوب 1383/11/07 هيات وزيران)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 9

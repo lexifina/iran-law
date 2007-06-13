@@ -1,6 +1,6 @@
-# قانون حمايت از حقوق مصرف كنندگان خودرو
+# قانون حمایت از حقوق مصرف کنندگان خودرو
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-117491: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/117491>
-- Date: 2007-06-13 (approval day: مصوب 1386/03/23 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210411130041 of https://rc.majlis.ir/fa/law/show/97988), <https://rc.majlis.ir/fa/law/show/97988>
+- Date: 2007-06-13 (approval day: تاریخ تصویب 1386/03/23 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 9
+- Units: 11

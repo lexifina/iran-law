@@ -1,6 +1,6 @@
-# قانون نظام هماهنگ پرداخت کارکنان دولت
+# قانون نظام هماهنگ پرداخت كاركنان دولت
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171020161301 of http://rc.majlis.ir:80/fa/law/show/91935), <https://rc.majlis.ir/fa/law/show/91935>
-- Date: 1991-09-04 (approval day: تاریخ تصویب 1370/06/13 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072019 of http://qavanin.ir:80/Law/TreeText/83314 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83314>
+- Date: 2007-09-30 (consolidated text: the page's time-slice list ends with «25_قانون مديريت خدمات كشوري_1386/07/08»; dated by that latest incorporated amendment's approval day 1386/07/08 (Solar Hijri); original approval مصوب 1370/06/13 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 22
+- Units: 18

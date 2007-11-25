@@ -1,6 +1,6 @@
 # اساسنامه شركت بهره برداري نيروگاه اتمي بوشهر
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-117136: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/117136>
-- Date: 2006-12-27 (approval day: مصوب 1385/10/06 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190611062320 of http://qavanin.ir:80/Law/TreeText/117136 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/117136>
+- Date: 2007-11-25 (consolidated text: the page's time-slice list ends with «2_اصلاح اساسنامه شركت بهره برداري نيروگاه اتمي بوشهر_1386/09/04»; dated by that latest incorporated amendment's approval day 1386/09/04 (Solar Hijri); original approval مصوب 1385/10/06 هيات وزيران)
 - Text layer: html
 - Units: 30

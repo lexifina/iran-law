@@ -1,6 +1,6 @@
 # قانون اصلاح قانون اساسنامه بنیاد شهید انقلاب اسلامی مصوب 1377
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20140717092810 of http://rc.majlis.ir:80/fa/law/show/133834), <https://rc.majlis.ir/fa/law/show/133834>
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170131212000 of http://rc.majlis.ir:80/fa/law/show/134957), <https://rc.majlis.ir/fa/law/show/134957>
 - Date: 2008-04-06 (approval day: تاریخ تصویب 1387/01/18 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 12
+- Units: 14

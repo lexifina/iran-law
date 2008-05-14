@@ -1,6 +1,6 @@
 # قانون الحاق چهار تبصره به ماده 18 قانون تشكيل شوراهاي آموزش و پرورش استانها، شهرستانها و مناطق كشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-85456: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/85456>
-- Date: 2000-05-10 (approval day: مصوب 1379/02/21 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190426115841 of http://qavanin.ir:80/Law/TreeText/85456 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85456>
+- Date: 2008-05-14 (consolidated text: the page's time-slice list ends with «2_قانون ساماندهي و حمايت از توليد و عرضه مسكن_1387/02/25»; dated by that latest incorporated amendment's approval day 1387/02/25 (Solar Hijri); original approval مصوب 1379/02/21 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
 # قانون بيمه اجباري مسئوليت مدني دارندگان وسائل نقليه موتوري زميني در مقابل شخص ثالث
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83662: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83662>
-- Date: 1969-01-13 (approval day: مصوب 1347/10/23 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072040 of http://qavanin.ir:80/Law/TreeText/83662 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83662>
+- Date: 2008-07-06 (consolidated text: the page's time-slice list ends with «2_قانون اصلاح قانون بيمه اجباري مسؤوليت مدني دارندگان وسايل نقليه موتوري زميني در مقابل شخص ثالث_1387/04/16»; dated by that latest incorporated amendment's approval day 1387/04/16 (Solar Hijri); original approval مصوب 1347/10/23 مجلس شوراي ملي)
 - Text layer: html
 - Units: full text (no article headings found)

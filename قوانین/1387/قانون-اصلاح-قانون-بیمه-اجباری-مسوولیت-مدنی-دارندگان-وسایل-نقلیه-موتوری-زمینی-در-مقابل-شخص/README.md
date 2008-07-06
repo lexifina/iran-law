@@ -1,6 +1,6 @@
-# قانون اصلاح قانون بيمه اجباري مسؤوليت مدني دارندگان وسايل نقليه موتوري زميني در مقابل شخص ثالث
+# قانون اصلاح قانون بیمه اجباری مسؤولیت مدنی دارندگان وسایل نقلیه موتوری زمینی در مقابل شخص ثالث
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-121235: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/121235>
-- Date: 2008-07-06 (approval day: مصوب 1387/04/16 کمیسیون اقتصادی مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-21 capture 20210513224740 of https://rc.majlis.ir/fa/law/show/134253), <https://rc.majlis.ir/fa/law/show/134253>
+- Date: 2008-07-06 (approval day: تاریخ تصویب 1387/04/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 29
+- Units: 30

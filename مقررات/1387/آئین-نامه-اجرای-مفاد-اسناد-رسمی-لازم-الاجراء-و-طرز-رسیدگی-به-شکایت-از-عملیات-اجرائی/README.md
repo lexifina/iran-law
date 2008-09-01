@@ -1,6 +1,6 @@
-# آئين نامه اجراي مفاد اسناد رسمي لازم الاجراء و طرز رسيدگي به شكايت از عمليات اجرائي
+# آئین نامه اجرای مفاد اسناد رسمی لازم الاجراء و طرز رسیدگی به شکایت از عملیات اجرائی سازمان ثبت اسناد و املاک کشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-121503: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/121503>
-- Date: 2008-09-01 (approval day: مصوب 1387/06/11 رئیس قوه قضائیه (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210618092648 of https://rc.majlis.ir/fa/law/show/134327), <https://rc.majlis.ir/fa/law/show/134327>
+- Date: 2008-09-01 (approval day: تاریخ تصویب 1387/06/11 (Solar Hijri) in the MRC record; approving body: مصوبات قوه قضاییه. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 202

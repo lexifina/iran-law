@@ -1,6 +1,6 @@
-# قانون تعيين وضعيت شوراهاي عالي
+# قانون تعیین وضعیت شوراهای عالی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-121608: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/121608>
-- Date: 2008-09-27 (approval day: مصوب 1387/07/06 مجمع تشخیص مصلحت نظام (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170911140450 of http://rc.majlis.ir:80/fa/law/show/134279), <https://rc.majlis.ir/fa/law/show/134279>
+- Date: 2008-09-27 (approval day: تاریخ تصویب 1387/07/06 (Solar Hijri) in the MRC record; approving body: مصوبات مجمع تشخیص مصلحت نظام. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

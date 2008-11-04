@@ -1,6 +1,6 @@
-# قانون الحاق دولت جمهوري اسلامي ايران به كنوانسيون سازمان ملل متحد براي مبارزه با فساد
+# قانون الحاق دولت جمهوری اسلامی ایران به کنوانسیون سازمان ملل متحد برای مبارزه با فساد
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-121772: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/121772>
-- Date: 2008-10-11 (approval day: مصوب 1387/07/20 مجمع تشخیص مصلحت نظام (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170930052508 of http://rc.majlis.ir:80/fa/law/show/134811), <https://rc.majlis.ir/fa/law/show/134811>
+- Date: 2008-11-04 (approval day: تاریخ تصویب 1387/08/14 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 71

@@ -1,6 +1,6 @@
 # قانون نحوه اجراء اصل هشتاد و پنجم و يكصد و سي و هشتم قانون اساسي جمهوري اسلامي ايران در رابطه با مسووليتهاي رئيس مجلس شوراي اسلامي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83470: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83470>
-- Date: 1990-01-16 (approval day: مصوب 1368/10/26 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190515175600 of http://qavanin.ir:80/Law/TreeText/83470 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83470>
+- Date: 2009-04-19 (consolidated text: the page's time-slice list ends with «3_قانون الحاق يك تبصره به قانون نحوه اجراء اصول هشتاد و پنجم (85) و يكصد و سي و هشتم (138) قانون اساسي جمهوري اسلامي ايران در رابطه با مسؤوليتهاي رئيس مجلس شوراي اسلامي مصوب 1368 و اصلاحات بعدي آن_1388/01/30»; dated by that latest incorporated amendment's approval day 1388/01/30 (Solar Hijri); original approval مصوب 1368/10/26 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

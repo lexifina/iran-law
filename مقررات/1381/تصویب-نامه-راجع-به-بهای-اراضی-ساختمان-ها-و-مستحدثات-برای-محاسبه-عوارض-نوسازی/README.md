@@ -1,6 +1,6 @@
 # تصويب نامه راجع به بهاي اراضي، ساختمان ها و مستحدثات براي محاسبه عوارض نوسازي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-105050: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/105050>
-- Date: 2003-02-09 (approval day: مصوب 1381/11/20 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190602063637 of http://qavanin.ir:80/Law/TreeText/105050 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/105050>
+- Date: 2009-05-02 (consolidated text: the page's time-slice list ends with «2_اصلاح تصويبنامه موضوع نحوه محاسبه عوارض نوسازي براي شهرداري هاي شهرهاي مشمول قانون نوسازي و عمران شهري_1388/02/12»; dated by that latest incorporated amendment's approval day 1388/02/12 (Solar Hijri); original approval مصوب 1381/11/20 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

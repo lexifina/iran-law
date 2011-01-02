@@ -1,6 +1,6 @@
-# قانون پيش فروش ساختمان
+# قانون پیش فروش ساختمان
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-176856: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/176856>
-- Date: 2011-01-02 (approval day: مصوب 1389/10/12 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210620095809 of https://rc.majlis.ir/fa/law/show/790091), <https://rc.majlis.ir/fa/law/show/790091>
+- Date: 2011-01-02 (approval day: تاریخ تصویب 1389/10/12 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 25

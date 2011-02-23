@@ -1,6 +1,6 @@
-# قانون اصلاح الگوي مصرف انرژي
+# قانون اصلاح الگوی مصرف انرژی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-177976: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/177976>
-- Date: 2011-02-23 (approval day: مصوب 1389/12/04 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2026-43 capture 20261017094121 of https://rc.majlis.ir/fa/law/show/789793), <https://rc.majlis.ir/fa/law/show/789793>
+- Date: 2011-02-23 (approval day: تاریخ تصویب 1389/12/04 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 75

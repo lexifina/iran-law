@@ -1,6 +1,6 @@
 # آيين نامه اجرايي تبصره ماده (66) قانون مديريت خدمات كشوري
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-166193: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/166193>
-- Date: 2010-05-09 (approval day: مصوب 1389/02/19 وزرای عضو کمیسیون اموراجتماعی و دولت الکترونیک هیات دولت (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190625120719 of http://qavanin.ir:80/Law/TreeText/166193 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/166193>
+- Date: 2011-05-08 (consolidated text: the page's time-slice list ends with «2_اصلاح جزء‌ ( 2 ) بند ( الف ) ماده ( 1 ) آيين نامه اجرايي تبصره ماده ( 66 ) قانون مديريت خدمات كشوري_1390/02/18»; dated by that latest incorporated amendment's approval day 1390/02/18 (Solar Hijri); original approval مصوب 1389/02/19 وزراي عضو كميسيون اموراجتماعي و دولت الكترونيك هيأت دولت)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
 # قانون اصلاح قانون تملك آپارتمانها
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83796: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83796>
-- Date: 1997-06-01 (approval day: مصوب 1376/03/11 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190121041148 of http://www.qavanin.ir:80/Law/TreeText/83796 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83796>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «2_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1376/03/11 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 7

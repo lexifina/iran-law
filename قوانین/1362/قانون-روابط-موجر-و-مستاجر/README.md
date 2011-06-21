@@ -1,6 +1,6 @@
 # قانون روابط موجر و مستأجر
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180311095753 of http://rc.majlis.ir:80/fa/law/show/90715?keyword=%D8%B1%D9%88%D8%A7%D8%A8%D8%B7+%D9%85%D9%88%D8%AC%D8%B1+%D9%88+%D9%85%D8%B3%D8%AA%D8%A7%D8%AC%D8%B1), <https://rc.majlis.ir/fa/law/show/90715>
-- Date: 1983-05-03 (approval day: تاریخ تصویب 1362/02/13 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190704093812 of http://www.qavanin.ir:80/Law/TreeText/83773 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83773>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «10_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1362/02/13 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 15

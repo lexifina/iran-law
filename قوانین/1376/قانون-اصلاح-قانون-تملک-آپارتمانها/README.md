@@ -1,6 +1,6 @@
-# قانون اصلاح قانون تملک آپارتمانها
+# قانون اصلاح قانون تملك آپارتمانها
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20220604000633 of https://rc.majlis.ir/fa/law/show/92879), <https://rc.majlis.ir/fa/law/show/92879>
-- Date: 1997-06-01 (approval day: تاریخ تصویب 1376/03/11 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190121041148 of http://www.qavanin.ir:80/Law/TreeText/83796 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83796>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «2_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1376/03/11 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 6
+- Units: 7

@@ -1,6 +1,6 @@
-# قانون پیش فروش ساختمان
+# قانون پيش فروش ساختمان
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210620095809 of https://rc.majlis.ir/fa/law/show/790091), <https://rc.majlis.ir/fa/law/show/790091>
-- Date: 2011-01-02 (approval day: تاریخ تصویب 1389/10/12 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190222205207 of http://qavanin.ir:80/Law/TreeText/176856 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/176856>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «2_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1389/10/12 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 25
+- Units: 23

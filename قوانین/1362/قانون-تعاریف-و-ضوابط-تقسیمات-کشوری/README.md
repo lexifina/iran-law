@@ -1,6 +1,6 @@
-# قانون تعاریف و ضوابط تقسیمات کشوری
+# قانون تعاريف و ضوابط تقسيمات كشوري
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210614101656 of https://rc.majlis.ir/fa/law/show/90769), <https://rc.majlis.ir/fa/law/show/90769>
-- Date: 1983-07-06 (approval day: تاریخ تصویب 1362/04/15 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190721032024 of http://qavanin.ir/Law/TreeText/83309 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83309>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «8_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1362/04/15 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 18

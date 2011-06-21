@@ -1,6 +1,6 @@
-# قانون عملیات بانکی بدون ربا ( بهره)
+# قانون عمليات بانكي بدون ربا (‌بهره)
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171002011304 of http://rc.majlis.ir:80/fa/law/show/90388), <https://rc.majlis.ir/fa/law/show/90388>
-- Date: 1983-08-30 (approval day: تاریخ تصویب 1362/06/08 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190218162539 of http://qavanin.ir:80/Law/TreeText/83319 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83319>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «7_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1362/06/08 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 27
+- Units: full text (no article headings found)

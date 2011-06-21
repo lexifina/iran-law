@@ -1,6 +1,6 @@
-# لایحه قانونی واگذاری اداره امور زندانها به وزارت دادگستری
+# لايحه قانوني واگذاري اداره امور زندانها به وزارت دادگستري
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20140706112324 of http://rc.majlis.ir:80/fa/law/show/98236), <https://rc.majlis.ir/fa/law/show/98236>
-- Date: 1979-09-04 (approval day: تاریخ تصویب 1358/06/13 (Solar Hijri) in the MRC record; approving body: مصوبات شورای انقلاب. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190629171403 of http://www.qavanin.ir:80/Law/TreeText/86995 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/86995>
+- Date: 2011-06-21 (consolidated text: the page's time-slice list ends with «4_قانون تشكيل وزارت راه و شهرسازي_1390/03/31»; dated by that latest incorporated amendment's approval day 1390/03/31 (Solar Hijri); original approval مصوب 1358/06/13 شوراي انقلاب جمهوري اسلامي ايران)
 - Text layer: html
-- Units: 12
+- Units: 11

@@ -1,6 +1,6 @@
-# قانون اصلاح ماده واحده قانون نحوه واگذاری اماکن و میادین و غرفه توزیع میوه مصوب 1358.10.5
+# قانون اصلاح ماده واحده قانون نحوه واگذاري اماكن و ميادين و غرفه توزيع ميوه
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190707005730 of http://rc.majlis.ir:80/fa/law/show/92277), <https://rc.majlis.ir/fa/law/show/92277>
-- Date: 1993-08-11 (approval day: تاریخ تصویب 1372/05/20 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190511103927 of http://qavanin.ir:80/Law/TreeText/83333 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83333>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «2_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1372/05/20 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

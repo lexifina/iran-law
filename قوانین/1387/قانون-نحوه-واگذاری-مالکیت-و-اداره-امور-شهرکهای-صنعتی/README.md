@@ -1,6 +1,6 @@
 # قانون نحوه واگذاري مالكيت و اداره امور شهركهاي صنعتي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-120423: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/120423>
-- Date: 2008-05-20 (approval day: مصوب 1387/02/31 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190416180336 of http://qavanin.ir:80/Law/TreeText/120423 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/120423>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «2_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1387/02/31 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 11

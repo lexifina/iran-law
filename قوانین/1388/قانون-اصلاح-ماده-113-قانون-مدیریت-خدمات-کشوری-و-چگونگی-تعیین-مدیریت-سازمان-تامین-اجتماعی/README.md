@@ -1,6 +1,6 @@
 # قانون اصلاح ماده (113) قانون مديريت خدمات كشوري و چگونگي تعيين مديريت سازمان تأمين اجتماعي و صندوقهاي بازنشستگي و بيمه هاي درماني
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-131883: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/131883>
-- Date: 2010-02-24 (approval day: مصوب 1388/12/05 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725071948 of http://qavanin.ir:80/Law/TreeText/131883 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/131883>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «7_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1388/12/05 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

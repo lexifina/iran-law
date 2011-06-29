@@ -1,6 +1,6 @@
-# قانون اصلاح ماده (113) قانون مدیریت خدمات کشوری و چگونگی تعیین مدیریت سازمان تأمین اجتماعی و صندوق های بازنشستگی و بیمه های درمانی
+# قانون اصلاح ماده (113) قانون مديريت خدمات كشوري و چگونگي تعيين مديريت سازمان تأمين اجتماعي و صندوقهاي بازنشستگي و بيمه هاي درماني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20170825072039 of http://rc.majlis.ir:80/fa/law/show/788957), <https://rc.majlis.ir/fa/law/show/788957>
-- Date: 2010-02-24 (approval day: تاریخ تصویب 1388/12/05 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725071948 of http://qavanin.ir:80/Law/TreeText/131883 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/131883>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «7_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1388/12/05 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

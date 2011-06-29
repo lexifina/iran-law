@@ -1,6 +1,6 @@
-# قانون ترویج تغذیه با شیر مادر و حمایت از مادران در دوران شیردهی
+# قانون ترويج تغذيه با شير مادر و حمايت از مادران در دوران شيردهي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210416205519 of https://rc.majlis.ir/fa/law/show/92645), <https://rc.majlis.ir/fa/law/show/92645>
-- Date: 1996-03-12 (approval day: تاریخ تصویب 1374/12/22 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. The source gives no Official Gazette publication day (laws take effect 15 days after publication, Civil Code art. 2), so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190627024852 of http://qavanin.ir:80/Law/TreeText/83409 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83409>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «4_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1374/12/22 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 11
+- Units: full text (no article headings found)

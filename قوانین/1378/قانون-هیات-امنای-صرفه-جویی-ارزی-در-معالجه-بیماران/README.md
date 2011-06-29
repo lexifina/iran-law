@@ -1,6 +1,6 @@
-# قانون هیأت امنای صرفه جویی ارزی در معالجه بیماران
+# قانون هيأت امناي صرفه جويي ارزي در معالجه بيماران
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210422222437 of https://rc.majlis.ir/fa/law/show/93247), <https://rc.majlis.ir/fa/law/show/93247>
-- Date: 1999-12-12 (approval day: تاریخ تصویب 1378/09/21 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190627180708 of http://qavanin.ir:80/Law/TreeText/85329 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85329>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «2_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1378/09/21 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 8
+- Units: full text (no article headings found)

@@ -1,6 +1,6 @@
 # قانون مجازات مرتكبين قاچاق
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83446: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83446>
-- Date: 1934-03-20 (approval day: مصوب 1312/12/29 کمیسیون مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190702144116 of http://qavanin.ir:80/Law/TreeText/83446 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83446>
+- Date: 2011-06-29 (consolidated text: the page's time-slice list ends with «26_ قانون تشكيل دو وزارتخانه تعاون، كار و رفاه اجتماعي و صنعت، معدن و تجارت_1390/04/08»; dated by that latest incorporated amendment's approval day 1390/04/08 (Solar Hijri); original approval مصوب 1312/12/29 كميسيون مجلس)
 - Text layer: html
-- Units: 6
+- Units: 7

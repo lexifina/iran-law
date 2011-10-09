@@ -1,6 +1,6 @@
-# قانون تسریع محاکمات
+# قانون تسريع محاكمات
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161109013201 of http://rc.majlis.ir:80/fa/law/show/91826?), <https://rc.majlis.ir/fa/law/show/91826>
-- Date: 1930-06-24 (approval day: تاریخ تصویب 1309/04/03 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20181231012943 of http://qavanin.ir:80/Law/TreeText/111941 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/111941>
+- Date: 2011-10-09 (consolidated text: the page's time-slice list ends with «14_قانون نظارت بر رفتار قضات_1390/07/17»; dated by that latest incorporated amendment's approval day 1390/07/17 (Solar Hijri); original approval مصوب 1309/04/03 كميسيون مجلس)
 - Text layer: html
-- Units: 77
+- Units: full text (no article headings found)

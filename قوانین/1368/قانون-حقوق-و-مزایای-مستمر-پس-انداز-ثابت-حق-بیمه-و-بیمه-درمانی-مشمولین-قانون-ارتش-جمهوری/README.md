@@ -1,6 +1,6 @@
-# قانون حقوق و مزایای مستمر، پس انداز ثابت، حق بیمه و بیمه درمانی مشمولین قانون ارتش جمهوری اسلامی ایران
+# ‌قانون حقوق و مزاياي مستمر، پس‌انداز ثابت، حق بيمه و بيمه درماني مشمولين قانون ارتش جمهوري اسلامي ايران
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161110053957 of http://rc.majlis.ir:80/fa/law/show/91749), <https://rc.majlis.ir/fa/law/show/91749>
-- Date: 1990-01-17 (approval day: تاریخ تصویب 1368/10/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072036 of http://qavanin.ir:80/Law/TreeText/83620 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83620>
+- Date: 2011-11-13 (consolidated text: the page's time-slice list ends with «7_قانون اصلاح موادي از قانون خدمت وظيفه عمومي_1390/08/22»; dated by that latest incorporated amendment's approval day 1390/08/22 (Solar Hijri); original approval مصوب 1368/10/27 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 24
+- Units: 23

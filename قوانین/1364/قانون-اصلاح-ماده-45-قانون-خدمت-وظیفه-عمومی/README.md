@@ -1,6 +1,6 @@
-# قانون اصلاح ماده 45 قانون خدمت وظیفه عمومی مصوب 1363.7.29 مجلس شورای اسلامی
+# قانون اصلاح ماده 45 قانون خدمت وظيفه عمومي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171014103743 of http://rc.majlis.ir:80/fa/law/show/91140?), <https://rc.majlis.ir/fa/law/show/91140>
-- Date: 1985-12-05 (approval day: تاریخ تصویب 1364/09/14 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725071937 of http://qavanin.ir:80/Law/TreeText/111642 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/111642>
+- Date: 2011-11-13 (consolidated text: the page's time-slice list ends with «2_قانون اصلاح موادي از قانون خدمت وظيفه عمومي_1390/08/22»; dated by that latest incorporated amendment's approval day 1390/08/22 (Solar Hijri); original approval مصوب 1364/09/14 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

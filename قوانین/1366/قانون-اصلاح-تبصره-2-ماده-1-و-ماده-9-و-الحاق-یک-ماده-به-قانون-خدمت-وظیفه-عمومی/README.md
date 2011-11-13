@@ -1,6 +1,6 @@
 # قانون اصلاح تبصره 2 ماده 1 و ماده 9 و الحاق يك ماده به قانون خدمت وظيفه عمومي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-86127: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/86127>
-- Date: 1987-10-25 (approval day: مصوب 1366/08/03 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072640 of http://qavanin.ir:80/Law/TreeText/86127 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/86127>
+- Date: 2011-11-13 (consolidated text: the page's time-slice list ends with «2_قانون اصلاح موادي از قانون خدمت وظيفه عمومي_1390/08/22»; dated by that latest incorporated amendment's approval day 1390/08/22 (Solar Hijri); original approval مصوب 1366/08/03 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 3

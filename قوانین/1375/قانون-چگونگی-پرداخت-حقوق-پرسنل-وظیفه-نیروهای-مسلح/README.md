@@ -1,6 +1,6 @@
-# قانون چگونگی پرداخت حقوق پرسنل وظیفه نیروهای مسلح
+# قانون چگونگي پرداخت حقوق پرسنل وظيفه نيروهاي مسلح
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160408045535 of http://rc.majlis.ir:80/fa/law/show/92691), <https://rc.majlis.ir/fa/law/show/92691>
-- Date: 1996-07-28 (approval day: تاریخ تصویب 1375/05/07 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072013 of http://qavanin.ir:80/Law/TreeText/83292 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83292>
+- Date: 2011-11-13 (consolidated text: the page's time-slice list ends with «3_قانون اصلاح موادي از قانون خدمت وظيفه عمومي_1390/08/22»; dated by that latest incorporated amendment's approval day 1390/08/22 (Solar Hijri); original approval مصوب 1375/05/07 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

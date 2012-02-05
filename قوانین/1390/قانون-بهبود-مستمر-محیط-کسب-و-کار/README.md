@@ -1,6 +1,6 @@
-# قانون بهبود مستمر محيط كسب و كار
+# قانون بهبود مستمر محیط کسب و کار
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-185683: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/185683>
-- Date: 2012-02-05 (approval day: مصوب 1390/11/16 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20200921084821 of https://rc.majlis.ir/fa/law/show/810363), <https://rc.majlis.ir/fa/law/show/810363>
+- Date: 2012-02-05 (approval day: تاریخ تصویب 1390/11/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 29

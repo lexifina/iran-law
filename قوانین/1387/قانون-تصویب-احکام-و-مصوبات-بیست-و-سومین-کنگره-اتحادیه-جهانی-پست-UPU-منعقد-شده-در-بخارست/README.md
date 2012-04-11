@@ -1,6 +1,6 @@
 # قانون تصويب احكام و مصوبات بيست و سومين كنگره اتحاديه جهاني پست ( UPU) منعقد شده در بخارست سال 2004 ميلادي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-121268: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/121268>
-- Date: 2008-07-27 (approval day: مصوب 1387/05/06 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725065729 of http://qavanin.ir:80/Law/TreeText/121268 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/121268>
+- Date: 2012-04-11 (consolidated text: the page's time-slice list ends with «2_قانون تصويب احكام و مصوبات بيست و چهارمين كنگره اتحاديه جهاني پست (UPU) منعقد شده در ژنو 2008 ميلادي - (1387 هجري شمسي)_1391/01/23»; dated by that latest incorporated amendment's approval day 1391/01/23 (Solar Hijri); original approval مصوب 1387/05/06 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 33
+- Units: 39

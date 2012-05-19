@@ -1,6 +1,6 @@
-# قانون محاسبات عمومی کشور
+# قانون محاسبات عمومي كشور
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-04 capture 20210119025823 of https://rc.majlis.ir/fa/law/show/91384), <https://rc.majlis.ir/fa/law/show/91384>
-- Date: 1987-08-23 (approval day: تاریخ تصویب 1366/06/01 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190505051723 of http://qavanin.ir:80/Law/TreeText/39467 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/39467>
+- Date: 2012-05-19 (consolidated text: the page's time-slice list ends with «32_قانون بودجه سال 1391 كل كشور_1391/02/30»; dated by that latest incorporated amendment's approval day 1391/02/30 (Solar Hijri); original approval مصوب 1366/06/01 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 140
+- Units: 133

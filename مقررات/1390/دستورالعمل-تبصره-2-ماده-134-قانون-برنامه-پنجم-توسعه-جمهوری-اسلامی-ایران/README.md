@@ -1,6 +1,6 @@
 # دستورالعمل تبصره (2‏) ماده (134‏) قانون برنامه پنجم توسعه جمهوري اسلامي ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-185984: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/185984>
-- Date: 2012-02-29 (approval day: مصوب 1390/12/10 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190322005807 of http://qavanin.ir:80/Law/TreeText/185984 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/185984>
+- Date: 2012-09-30 (consolidated text: the page's time-slice list ends with «2_اصلاح ماده (8) دستورالعمل تبصره (2) ماده (134) قانون برنامه پنجم توسعه جمهوري اسلامي ايران_1391/07/09»; dated by that latest incorporated amendment's approval day 1391/07/09 (Solar Hijri); original approval مصوب 1390/12/10 هيات وزيران)
 - Text layer: html
 - Units: 5

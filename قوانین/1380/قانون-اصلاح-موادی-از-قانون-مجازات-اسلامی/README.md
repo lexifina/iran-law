@@ -1,6 +1,6 @@
 # قانون اصلاح موادي از قانون مجازات اسلامي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-85744: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/85744>
-- Date: 2002-01-13 (approval day: مصوب 1380/10/23 مصوب 1380/10/23 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190413045828 of http://www.qavanin.ir:80/Law/TreeText/85744 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85744>
+- Date: 2013-04-21 (consolidated text: the page's time-slice list ends with «2_قانون مجازات اسلامي_1392/02/01»; dated by that latest incorporated amendment's approval day 1392/02/01 (Solar Hijri); original approval مصوب 1380/10/23 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 9

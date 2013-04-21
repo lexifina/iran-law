@@ -1,6 +1,6 @@
-# قانون اقدامات تأمینی
+# قانون اقدامات تأميني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190824215130 of https://rc.majlis.ir/fa/law/show/95204), <https://rc.majlis.ir/fa/law/show/95204>
-- Date: 1960-05-02 (approval day: تاریخ تصویب 1339/02/12 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190525033402 of http://www.qavanin.ir:80/Law/TreeText/85501 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85501>
+- Date: 2013-04-21 (consolidated text: the page's time-slice list ends with «2_قانون مجازات اسلامي_1392/02/01»; dated by that latest incorporated amendment's approval day 1392/02/01 (Solar Hijri); original approval مصوب 1339/02/12 كميسيون مشترك مجلسين)
 - Text layer: html
-- Units: 21
+- Units: full text (no article headings found)

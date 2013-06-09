@@ -1,6 +1,6 @@
-# قانون اصلاح قانون تجميع انتخابات دوره پنجم شوراهاي اسلامي با دوره يازدهم رياست جمهوري
+# قانون اصلاح قانون تجمیع انتخابات دوره پنجم شوراهای اسلامی با دوره یازدهم ریاست جمهوری
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-204708: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/204708>
-- Date: 2013-06-09 (approval day: مصوب 1392/03/19 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171010065622 of http://rc.majlis.ir:80/fa/law/show/852181?), <https://rc.majlis.ir/fa/law/show/852181>
+- Date: 2013-06-09 (approval day: تاریخ تصویب 1392/03/19 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

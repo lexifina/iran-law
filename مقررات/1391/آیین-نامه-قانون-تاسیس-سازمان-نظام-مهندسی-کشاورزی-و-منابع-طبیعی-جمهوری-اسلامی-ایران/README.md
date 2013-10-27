@@ -1,6 +1,6 @@
 # آيين نامه قانون تأسيس سازمان نظام مهندسي كشاورزي و منابع طبيعي جمهوري اسلامي ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-191675: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/191675>
-- Date: 2012-12-19 (approval day: مصوب 1391/09/29 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190721095317 of http://qavanin.ir:80/Law/TreeText/191675 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/191675>
+- Date: 2013-10-27 (consolidated text: the page's time-slice list ends with «2_اصلاح آيين نامه قانون تاسيس سازمان نظام مهندسي كشاورزي و منابع طبيعي جمهوري اسلامي ايران_1392/08/05»; dated by that latest incorporated amendment's approval day 1392/08/05 (Solar Hijri); original approval مصوب 1391/09/29 هيات وزيران)
 - Text layer: html
 - Units: 80

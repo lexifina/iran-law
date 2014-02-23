@@ -1,6 +1,6 @@
 # قانون آيين دادرسي دادگاههاي عمومي و انقلاب (در امور كيفري)
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-85000: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/85000>
-- Date: 1999-09-19 (approval day: مصوب 1378/06/28 کمیسیون امور قضایی و حقوقی مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190723225231 of http://qavanin.ir:80/Law/TreeText/85000 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85000>
+- Date: 2014-02-23 (consolidated text: the page's time-slice list ends with «11_قانون آيين دادرسي كيفري_1392/12/04»; dated by that latest incorporated amendment's approval day 1392/12/04 (Solar Hijri); original approval مصوب 1378/06/28 كميسيون امور قضايي و حقوقي مجلس)
 - Text layer: html
 - Units: 111

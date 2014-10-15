@@ -1,6 +1,6 @@
 # اساسنامه شركت سهامي توسعه منابع آب و نيروي ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-105694: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/105694>
-- Date: 2003-05-28 (approval day: مصوب 1382/03/07 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190720012840 of http://qavanin.ir:80/Law/TreeText/105694 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/105694>
+- Date: 2014-10-15 (consolidated text: the page's time-slice list ends with «6_اصلاح ماده (6) اساسنامه شركت سهامي توسعه منابع آب و نيروي ايران_1393/07/23»; dated by that latest incorporated amendment's approval day 1393/07/23 (Solar Hijri); original approval مصوب 1382/03/07 هيات وزيران)
 - Text layer: html
-- Units: 27
+- Units: 24

@@ -1,6 +1,6 @@
 # تصويب ‌نامه در خصوص تعيين مناطق محروم و كمتر توسعه يافته در امور حمايتي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-123456: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/123456>
-- Date: 2009-05-10 (approval day: مصوب 1388/02/20 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190624182604 of http://www.qavanin.ir:80/Law/TreeText/123456 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/123456>
+- Date: 2015-05-03 (consolidated text: the page's time-slice list ends with «9_اصلاح تصويبنامه موضوع تنفيذ فهرست مناطق كمتر توسعه يافته براي دوره برنامه پنجساله پنجم توسعه _1394/02/13»; dated by that latest incorporated amendment's approval day 1394/02/13 (Solar Hijri); original approval مصوب 1388/02/20 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

@@ -1,6 +1,6 @@
-# قانون اصلاح قانون آيين دادرسي كيفري
+# قانون اصلاح قانون آیین دادرسی کیفری
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-249869: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/249869>
-- Date: 2015-06-14 (approval day: مصوب 1394/03/24 کمیسیون امور قضایی و حقوقی مجلس (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210418084707 of https://rc.majlis.ir/fa/law/show/934354), <https://rc.majlis.ir/fa/law/show/934354>
+- Date: 2015-06-14 (approval day: تاریخ تصویب 1394/03/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 38

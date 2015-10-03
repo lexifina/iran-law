@@ -1,0 +1,6 @@
+# لایحه تصویب کنوانسیونو میناماتا در مورد جیوه
+
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20171005201939 of http://rc.majlis.ir:80/fa/law/show/938792), <https://rc.majlis.ir/fa/law/show/938792>
+- Date: 2015-10-03 (approval day: تاریخ تصویب 1394/07/11 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Text layer: html
+- Units: 35

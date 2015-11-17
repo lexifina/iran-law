@@ -1,6 +1,6 @@
 # آئين نامه جايزه ادبي جلال آل احمد
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-116200: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/116200>
-- Date: 2006-11-14 (approval day: مصوب 1385/08/23 شورای عالی انقلاب فرهنگی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Common Crawl CC-MAIN-2019-09 capture 20190218022406 of http://qavanin.ir/Law/TreeText/116200 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/116200>
+- Date: 2015-11-17 (consolidated text: the page's time-slice list ends with «2_مصوبه اصلاح و تكميل موادي از آيين نامه جايزه ادبي جلال آل احمد_1394/08/26»; dated by that latest incorporated amendment's approval day 1394/08/26 (Solar Hijri); original approval مصوب 1385/08/23 شوراي عالي انقلاب فرهنگي)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 12

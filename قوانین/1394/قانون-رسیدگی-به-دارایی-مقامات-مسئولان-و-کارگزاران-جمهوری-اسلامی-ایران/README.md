@@ -1,6 +1,6 @@
-# قانون رسيدگي به دارايي مقامات، مسئولان و كارگزاران جمهوري اسلامي ايران
+# قانون رسیدگی به دارایی مقامات، مسئولان و کارگزاران جمهوری اسلامی ایران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-84281: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/84281>
-- Date: 2015-10-31 (approval day: مصوب 1394/08/09 مجمع تشخیص مصلحت نظام (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20191206155758 of http://rc.majlis.ir/fa/law/show/949850), <https://rc.majlis.ir/fa/law/show/949850>
+- Date: 2015-12-05 (approval day: تاریخ تصویب 1394/09/14 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 6

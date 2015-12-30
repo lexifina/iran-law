@@ -1,6 +1,6 @@
 # آيين نامه اجرايي حمايت از صادركنندگان خدمات فني و مهندسي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-164683: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/164683>
-- Date: 2010-02-28 (approval day: مصوب 1388/12/09 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190507083818 of http://www.qavanin.ir:80/Law/TreeText/164683 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/164683>
+- Date: 2015-12-30 (consolidated text: the page's time-slice list ends with «4_افزودن يك تبصره به ماده (8) آيين نامه اجرايي حمايت از صادركنندگان خدمات فني و مهندسي_1394/10/09»; dated by that latest incorporated amendment's approval day 1394/10/09 (Solar Hijri); original approval مصوب 1388/12/09 هيات وزيران)
 - Text layer: html
 - Units: 5

@@ -1,6 +1,6 @@
-# قانون موافقتنامه حفاظت و بهره برداری بهینه از منابع زنده آبی دریای خزر
+# قانون موافقتنامه حفاظت و بهره برداري بهينه از منابع زنده آبي درياي خزر
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161101025914 of http://rc.majlis.ir:80/fa/law/show/959546), <https://rc.majlis.ir/fa/law/show/959546>
-- Date: 2015-07-04 (approval day: تاریخ تصویب 1394/04/13 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-253737: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/253737>
+- Date: 2016-01-25 (approval day: مصوب 1394/11/05 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
 - Text layer: html
 - Units: 18

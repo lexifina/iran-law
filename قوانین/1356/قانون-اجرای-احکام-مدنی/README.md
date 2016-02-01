@@ -1,6 +1,6 @@
 # قانون اجراي احكام مدني
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-83430: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/83430>
-- Date: 1977-10-23 (approval day: مصوب 1356/08/01 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190131105704 of http://qavanin.ir:80/Law/TreeText/83430 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83430>
+- Date: 2016-02-01 (consolidated text: the page's time-slice list ends with «2_قانون اصلاح تبصره (2) ماده (96) قانون اجراي احكام مدني_1394/11/12»; dated by that latest incorporated amendment's approval day 1394/11/12 (Solar Hijri); original approval مصوب 1356/08/01 مجلس شوراي ملي)
 - Text layer: html
 - Units: 125

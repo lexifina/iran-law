@@ -1,6 +1,6 @@
-# قانون اجرای احکام مدنی
+# قانون اجراي احكام مدني
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20210501054649 of https://rc.majlis.ir/fa/law/show/97591), <https://rc.majlis.ir/fa/law/show/97591>
-- Date: 1977-10-23 (approval day: تاریخ تصویب 1356/08/01 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190131105704 of http://qavanin.ir:80/Law/TreeText/83430 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83430>
+- Date: 2016-02-01 (consolidated text: the page's time-slice list ends with «2_قانون اصلاح تبصره (2) ماده (96) قانون اجراي احكام مدني_1394/11/12»; dated by that latest incorporated amendment's approval day 1394/11/12 (Solar Hijri); original approval مصوب 1356/08/01 مجلس شوراي ملي)
 - Text layer: html
-- Units: 180
+- Units: 125

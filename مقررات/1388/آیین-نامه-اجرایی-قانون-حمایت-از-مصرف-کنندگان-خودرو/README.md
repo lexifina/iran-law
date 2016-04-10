@@ -1,6 +1,6 @@
 # آيين نامه اجرايي قانون حمايت از مصرف كنندگان خودرو
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-167768: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/167768>
-- Date: 2009-10-23 (approval day: مصوب 1388/08/01 وزیران عضو کارگروه حمایت از تولید (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190223214212 of http://qavanin.ir:80/Law/TreeText/167768 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/167768>
+- Date: 2016-04-10 (consolidated text: the page's time-slice list ends with «2_آيين نامه اجرايي قانون حمايت از حقوق مصرف كنندگان خودرو_1395/01/22»; dated by that latest incorporated amendment's approval day 1395/01/22 (Solar Hijri); original approval مصوب 1388/08/01 وزيران عضو كارگروه حمايت از توليد)
 - Text layer: html
 - Units: 2

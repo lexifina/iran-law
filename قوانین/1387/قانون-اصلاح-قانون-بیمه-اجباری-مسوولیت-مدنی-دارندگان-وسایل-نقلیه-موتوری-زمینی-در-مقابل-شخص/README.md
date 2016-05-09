@@ -1,6 +1,6 @@
-# قانون اصلاح قانون بیمه اجباری مسؤولیت مدنی دارندگان وسایل نقلیه موتوری زمینی در مقابل شخص ثالث
+# قانون اصلاح قانون بيمه اجباري مسؤوليت مدني دارندگان وسايل نقليه موتوري زميني در مقابل شخص ثالث
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-21 capture 20210513224740 of https://rc.majlis.ir/fa/law/show/134253), <https://rc.majlis.ir/fa/law/show/134253>
-- Date: 2008-07-06 (approval day: تاریخ تصویب 1387/04/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190723224654 of http://qavanin.ir:80/Law/TreeText/121235 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/121235>
+- Date: 2016-05-09 (consolidated text: the page's time-slice list ends with «8_قانون بيمه اجباري خسارات وارد شده به شخص ثالث در اثر حوادث ناشي از وسايل نقليه_1395/02/20»; dated by that latest incorporated amendment's approval day 1395/02/20 (Solar Hijri); original approval مصوب 1387/04/16 كميسيون اقتصادي مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 30
+- Units: 29

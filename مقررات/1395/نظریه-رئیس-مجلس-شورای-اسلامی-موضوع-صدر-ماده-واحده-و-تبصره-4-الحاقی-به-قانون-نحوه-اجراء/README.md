@@ -1,6 +1,6 @@
 # نظریه رئیس مجلس شورای اسلامی موضوع صدر ماده واحده و تبصره (۴) الحاقی به « قانون نحوه اجراء اصول هشتاد و پنجم (۸۵) و یکصد و سی و هشتم (۱۳۸) قانون اساسی جمهوری اسلامی ایران»
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160818220736 of http://rc.majlis.ir:80/fa/law/show/981908), <https://rc.majlis.ir/fa/law/show/981908>
-- Date: 2016-06-07 (approval day: تاریخ تصویب 1395/03/18 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190719163002 of https://rc.majlis.ir/fa/law/show/1005377), <https://rc.majlis.ir/fa/law/show/1005377>
+- Date: 2016-07-13 (approval day: تاریخ تصویب 1395/04/23 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

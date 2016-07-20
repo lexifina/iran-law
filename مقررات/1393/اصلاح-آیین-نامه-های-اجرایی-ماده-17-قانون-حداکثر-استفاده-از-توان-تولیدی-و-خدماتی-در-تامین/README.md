@@ -1,6 +1,6 @@
 # اصلاح آيين نامه هاي اجرايي ماده (17) قانون حداكثر استفاده از توان توليدي و خدماتي در تأمين نيازهاي كشور و تقويت آنها در امر صادرات و اصلاح ماده (104) قانون مالياتهاي مستقيم و بند (48) قانون بودجه سال 1392 كل كشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-246031: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/246031>
-- Date: 2015-01-21 (approval day: مصوب 1393/11/01 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190224114701 of http://qavanin.ir:80/Law/TreeText/246031 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/246031>
+- Date: 2016-07-20 (consolidated text: the page's time-slice list ends with «2_اصلاح آيين نامه اجرايي ماده (17) قانون حداكثر استفاده از توان توليدي و خدماتي در تأمين نيازهاي كشور و تقويت آنها در امر صادرات و اصلاح ماده (104) قانون ماليات هاي مستقيم _1395/04/30»; dated by that latest incorporated amendment's approval day 1395/04/30 (Solar Hijri); original approval مصوب 1393/11/01 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

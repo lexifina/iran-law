@@ -1,6 +1,6 @@
 # قانون الحاق دولت جمهوري اسلامي ايران به مقررات بين المللي ايمني جان اشخاص در دريا
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-84240: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/84240>
-- Date: 1994-05-17 (approval day: مصوب 1373/02/27 هجری شمسی مطابق با 1974 میلادی سازمان بین المللی دریانوردی مصوب 1373/02/27 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190615000139 of http://qavanin.ir:80/Law/TreeText/84240 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/84240>
+- Date: 2016-08-31 (consolidated text: the page's time-slice list ends with «3_قانون تصويب اصلاحات مقررات بين المللي ايمني جان اشخاص در دريا_1395/06/10»; dated by that latest incorporated amendment's approval day 1395/06/10 (Solar Hijri); original approval مصوب 1373/02/27 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 13

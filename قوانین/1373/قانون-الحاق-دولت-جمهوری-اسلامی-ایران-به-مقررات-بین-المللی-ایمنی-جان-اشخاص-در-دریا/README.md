@@ -1,6 +1,6 @@
-# قانون الحاق دولت جمهوری اسلامی ایران به مقررات بین المللی ایمنی جان اشخاص در دریا مصوب 1353 هجری شمسی مطابق با 1974 میلادی سازمان بین المللی دریانوردی
+# قانون الحاق دولت جمهوري اسلامي ايران به مقررات بين المللي ايمني جان اشخاص در دريا
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20150108172935 of http://rc.majlis.ir:80/fa/law/show/92422), <https://rc.majlis.ir/fa/law/show/92422>
-- Date: 1994-05-17 (approval day: تاریخ تصویب 1373/02/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190615000139 of http://qavanin.ir:80/Law/TreeText/84240 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/84240>
+- Date: 2016-08-31 (consolidated text: the page's time-slice list ends with «3_قانون تصويب اصلاحات مقررات بين المللي ايمني جان اشخاص در دريا_1395/06/10»; dated by that latest incorporated amendment's approval day 1395/06/10 (Solar Hijri); original approval مصوب 1373/02/27 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 3
+- Units: 13

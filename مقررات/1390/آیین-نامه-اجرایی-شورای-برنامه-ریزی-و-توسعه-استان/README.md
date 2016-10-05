@@ -1,6 +1,6 @@
 # آيين نامه اجرايي شوراي برنامه ريزي و توسعه استان
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-179832: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/179832>
-- Date: 2011-10-12 (approval day: مصوب 1390/07/20 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190423015504 of http://qavanin.ir:80/Law/TreeText/179832 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/179832>
+- Date: 2016-10-05 (consolidated text: the page's time-slice list ends with «7_الحاق بند (ك) به ماده (9) آيين نامه اجرايي شوراي برنامه ريزي و توسعه استان_1395/07/14»; dated by that latest incorporated amendment's approval day 1395/07/14 (Solar Hijri); original approval مصوب 1390/07/20 هيات وزيران)
 - Text layer: html
-- Units: 6
+- Units: 27

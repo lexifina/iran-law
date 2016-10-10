@@ -1,6 +1,6 @@
 # مصوبه شوراي عالي شهرسازي و معماري ايران در خصوص طرح جامع ـ تفصيلي شهر كياشهر در استان گيلان
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-237270: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/237270>
-- Date: 2014-06-09 (approval day: مصوب 1393/03/19 شورای عالی شهرسازی و معماری ایران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190718120338 of http://qavanin.ir:80/Law/TreeText/237270 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/237270>
+- Date: 2016-10-10 (consolidated text: the page's time-slice list ends with «2_مصوبه شوراي عالي شهرسازي و معماري ايران در خصوص طرح جامع - تفصيلي شهر كياشهر_1395/07/19»; dated by that latest incorporated amendment's approval day 1395/07/19 (Solar Hijri); original approval مصوب 1393/03/19 شوراي عالي شهرسازي و معماري ايران)
 - Text layer: html
 - Units: full text (no article headings found)

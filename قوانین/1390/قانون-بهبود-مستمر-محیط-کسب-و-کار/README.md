@@ -1,6 +1,6 @@
-# قانون بهبود مستمر محیط کسب و کار
+# قانون بهبود مستمر محيط كسب و كار
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20200921084821 of https://rc.majlis.ir/fa/law/show/810363), <https://rc.majlis.ir/fa/law/show/810363>
-- Date: 2012-02-05 (approval day: تاریخ تصویب 1390/11/16 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190618045015 of http://www.qavanin.ir:80/Law/TreeText/185683 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/185683>
+- Date: 2017-01-29 (consolidated text: the page's time-slice list ends with «3_قانون احكام دائمي برنامه هاي توسعه كشور_1395/11/10»; dated by that latest incorporated amendment's approval day 1395/11/10 (Solar Hijri); original approval مصوب 1390/11/16 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 29
+- Units: 28

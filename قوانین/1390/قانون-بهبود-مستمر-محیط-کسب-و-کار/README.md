@@ -1,6 +1,6 @@
 # قانون بهبود مستمر محيط كسب و كار
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-185683: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/185683>
-- Date: 2012-02-05 (approval day: مصوب 1390/11/16 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190618045015 of http://www.qavanin.ir:80/Law/TreeText/185683 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/185683>
+- Date: 2017-01-29 (consolidated text: the page's time-slice list ends with «3_قانون احكام دائمي برنامه هاي توسعه كشور_1395/11/10»; dated by that latest incorporated amendment's approval day 1395/11/10 (Solar Hijri); original approval مصوب 1390/11/16 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 28

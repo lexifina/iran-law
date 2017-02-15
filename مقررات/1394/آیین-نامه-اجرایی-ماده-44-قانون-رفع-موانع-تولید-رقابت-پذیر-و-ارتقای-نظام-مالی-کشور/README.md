@@ -1,6 +1,6 @@
 # آيين نامه اجرايي ماده (44) قانون رفع موانع توليد رقابت پذير و ارتقاي نظام مالي كشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-98647: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/98647>
-- Date: 2015-08-02 (approval day: مصوب 1394/05/11 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190531083959 of http://qavanin.ir:80/Law/TreeText/98647 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/98647>
+- Date: 2017-02-15 (consolidated text: the page's time-slice list ends with «3_الحاق بندهاي (11) و (12) به ماده (8) آيين نامه اجرايي ماده (44) قانون رفع موانع توليد رقابت پذير و ارتقاي نظام مالي كشور_1395/11/27»; dated by that latest incorporated amendment's approval day 1395/11/27 (Solar Hijri); original approval مصوب 1394/05/11 هيات وزيران)
 - Text layer: html
 - Units: 8

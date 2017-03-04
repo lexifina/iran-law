@@ -1,6 +1,6 @@
-# قانون ثبت اسناد و املاک
+# قانون ثبت اسناد و املاك
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-10 capture 20210226072253 of https://rc.majlis.ir/fa/law/show/92284), <https://rc.majlis.ir/fa/law/show/92284>
-- Date: 1932-03-17 (approval day: تاریخ تصویب 1310/12/26 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190425051925 of http://www.qavanin.ir:80/Law/TreeText/83605 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83605>
+- Date: 2017-03-04 (consolidated text: the page's time-slice list ends with «41_قانون برنامه پنجساله ششم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري اسلامي ايران (1400 - 1396)_1395/12/14»; dated by that latest incorporated amendment's approval day 1395/12/14 (Solar Hijri); original approval مصوب 1310/12/26 كميسيون مجلس)
 - Text layer: html
-- Units: 139
+- Units: 3

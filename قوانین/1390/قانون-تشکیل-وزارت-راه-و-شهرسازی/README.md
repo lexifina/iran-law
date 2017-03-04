@@ -1,6 +1,6 @@
-# قانون تشکیل وزارت راه و شهرسازی
+# قانون تشكيل وزارت راه و شهرسازي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180519181746 of http://rc.majlis.ir:80/fa/law/show/792455), <https://rc.majlis.ir/fa/law/show/792455>
-- Date: 2011-06-21 (approval day: تاریخ تصویب 1390/03/31 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190704093807 of http://www.qavanin.ir:80/Law/TreeText/178576 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/178576>
+- Date: 2017-03-04 (consolidated text: the page's time-slice list ends with «2_قانون برنامه پنجساله ششم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري اسلامي ايران (1400 - 1396)_1395/12/14»; dated by that latest incorporated amendment's approval day 1395/12/14 (Solar Hijri); original approval مصوب 1390/03/31 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 4

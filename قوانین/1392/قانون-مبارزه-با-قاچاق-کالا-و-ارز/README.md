@@ -1,6 +1,6 @@
 # قانون مبارزه با قاچاق كالا و ارز
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-222166: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/222166>
-- Date: 2013-12-24 (approval day: مصوب 1392/10/03 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20181218054201 of http://www.qavanin.ir:80/Law/TreeText/222166 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/222166>
+- Date: 2017-03-04 (consolidated text: the page's time-slice list ends with «4_قانون برنامه پنجساله ششم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري اسلامي ايران (1400 - 1396)_1395/12/14»; dated by that latest incorporated amendment's approval day 1395/12/14 (Solar Hijri); original approval مصوب 1392/10/03 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: 74

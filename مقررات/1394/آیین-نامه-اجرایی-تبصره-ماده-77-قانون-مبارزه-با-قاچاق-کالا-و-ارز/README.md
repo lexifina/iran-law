@@ -1,6 +1,6 @@
 # آيين نامه اجرايي تبصره ماده (77) قانون مبارزه با قاچاق كالا و ارز
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-248240: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/248240>
-- Date: 2015-05-03 (approval day: مصوب 1394/02/13 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190415082651 of http://qavanin.ir:80/Law/TreeText/248240 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/248240>
+- Date: 2017-03-08 (consolidated text: the page's time-slice list ends with «2_اصلاح ماده (4) آيين نامه اجرايي تبصره ماده (77) قانون مبارزه با قاچاق كالا و ارز_1395/12/18»; dated by that latest incorporated amendment's approval day 1395/12/18 (Solar Hijri); original approval مصوب 1394/02/13 هيات وزيران)
 - Text layer: html
 - Units: 3

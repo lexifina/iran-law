@@ -1,6 +1,6 @@
-# قانون مقررات استخدامی سپاه پاسداران انقلاب اسلامی
+# قانون مقررات استخدامي سپاه پاسداران انقلاب اسلامي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210417141306 of https://rc.majlis.ir/fa/law/show/91961), <https://rc.majlis.ir/fa/law/show/91961>
-- Date: 1991-10-13 (approval day: تاریخ تصویب 1370/07/21 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. The source gives no Official Gazette publication day (laws take effect 15 days after publication, Civil Code art. 2), so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072033 of http://qavanin.ir:80/Law/TreeText/83441 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83441>
+- Date: 2017-03-14 (consolidated text: the page's time-slice list ends with «18_قانون تشكيل هيأت هاي انضباطي رسيدگي به شكايات و تخلفات كاركنان نيروهاي مسلح_1395/12/24»; dated by that latest incorporated amendment's approval day 1395/12/24 (Solar Hijri); original approval مصوب 1370/07/21 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 235
+- Units: 14

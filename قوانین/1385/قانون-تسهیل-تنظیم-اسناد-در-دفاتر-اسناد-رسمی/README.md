@@ -1,6 +1,6 @@
-# قانون تسهیل تنظیم اسناد در دفاتر اسناد رسمی
+# قانون تسهيل تنظيم اسناد در دفاتر اسناد رسمي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210417154130 of https://rc.majlis.ir/fa/law/show/97814), <https://rc.majlis.ir/fa/law/show/97814>
-- Date: 2006-08-15 (approval day: تاریخ تصویب 1385/05/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190703093537 of http://www.qavanin.ir:80/Law/TreeText/111980 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/111980>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «3_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1385/05/24 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 8
+- Units: 7

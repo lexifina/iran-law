@@ -1,6 +1,6 @@
-# قانون آب و نحوه ملی شدن آن
+# قانون آب و نحوه ملي شدن آن
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2026-43 capture 20261017094149 of https://rc.majlis.ir/fa/law/show/96242), <https://rc.majlis.ir/fa/law/show/96242>
-- Date: 1968-07-18 (approval day: تاریخ تصویب 1347/04/27 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. The source gives no Official Gazette publication day (laws take effect 15 days after publication, Civil Code art. 2), so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190303080909 of http://qavanin.ir:80/Law/TreeText/114693 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114693>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «3_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1347/04/27 مجلس شوراي ملي)
 - Text layer: html
 - Units: 66

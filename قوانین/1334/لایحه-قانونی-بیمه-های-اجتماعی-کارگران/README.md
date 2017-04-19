@@ -1,6 +1,6 @@
-# لایحه قانونی بیمه های اجتماعی کارگران
+# لايحه قانوني بيمه هاي اجتماعي كارگران
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180220175734 of http://rc.majlis.ir:80/fa/law/show/94760), <https://rc.majlis.ir/fa/law/show/94760>
-- Date: 1955-07-16 (approval day: تاریخ تصویب 1334/04/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190629060329 of http://qavanin.ir:80/Law/TreeText/114141 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114141>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «4_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1334/04/24 كميسيون مشترك مجلسين)
 - Text layer: html
-- Units: 113
+- Units: 96

@@ -1,6 +1,6 @@
-# قانون برنامه سوم توسعه اقتصادی، اجتماعی و فرهنگی جمهوری اسلامی ایران
+# قانون برنامه سوم توسعه اقتصادي، اجتماعي و فرهنگي جمهوري اسلامي ايران
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210616115339 of https://rc.majlis.ir/fa/law/show/93301), <https://rc.majlis.ir/fa/law/show/93301>
-- Date: 2000-04-05 (approval day: تاریخ تصویب 1379/01/17 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190421211239 of http://qavanin.ir:80/Law/TreeText/38175 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/38175>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «39_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1379/01/17 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 199
+- Units: 196

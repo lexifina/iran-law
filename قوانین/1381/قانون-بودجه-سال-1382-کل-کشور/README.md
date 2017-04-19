@@ -1,6 +1,6 @@
-# قانون بودجه سال 1382 کل کشور
+# قانون بودجه سال 1382 كل كشور
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180220125554 of http://rc.majlis.ir:80/fa/law/show/99695), <https://rc.majlis.ir/fa/law/show/99695>
-- Date: 2003-03-15 (approval day: تاریخ تصویب 1381/12/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجمع تشخیص مصلحت نظام. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20181115130711 of http://qavanin.ir:80/Law/TreeText/85883 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85883>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «10_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1381/12/24 مجمع تشخيص مصلحت نظام)
 - Text layer: html
 - Units: full text (no article headings found)

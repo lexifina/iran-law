@@ -1,6 +1,6 @@
-# لایحه قانونی اصلاح قسمتی از قانون تجارت
+# لايحه قانوني اصلاح قسمتي از قانون تجارت
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210612112257 of https://rc.majlis.ir/fa/law/show/96314), <https://rc.majlis.ir/fa/law/show/96314>
-- Date: 1969-03-15 (approval day: تاریخ تصویب 1347/12/24 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. The source gives no Official Gazette publication day (laws take effect 15 days after publication, Civil Code art. 2), so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190108072602 of http://qavanin.ir:80/Law/TreeText/83829 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83829>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «6_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1347/12/24 كميسيون مشترك مجلسين)
 - Text layer: html
-- Units: 300
+- Units: 280

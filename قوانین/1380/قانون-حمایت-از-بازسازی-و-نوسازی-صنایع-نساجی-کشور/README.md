@@ -1,6 +1,6 @@
 # قانون حمايت از بازسازي و نوسازي صنايع نساجي كشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-85702: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/85702>
-- Date: 2001-09-25 (approval day: مصوب 1380/07/03 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190416184431 of http://qavanin.ir:80/Law/TreeText/85702 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85702>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «4_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1380/07/03 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

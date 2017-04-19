@@ -1,6 +1,6 @@
-# قانون حمایت از بازسازی و نوسازی صنایع نساجی کشور
+# قانون حمايت از بازسازي و نوسازي صنايع نساجي كشور
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190410125936 of http://rc.majlis.ir:80/fa/law/show/93626), <https://rc.majlis.ir/fa/law/show/93626>
-- Date: 2001-09-25 (approval day: تاریخ تصویب 1380/07/03 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190416184431 of http://qavanin.ir:80/Law/TreeText/85702 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85702>
+- Date: 2017-04-19 (consolidated text: the page's time-slice list ends with «4_قانون تنقيح قوانين مالياتي كشور_1396/01/30»; dated by that latest incorporated amendment's approval day 1396/01/30 (Solar Hijri); original approval مصوب 1380/07/03 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

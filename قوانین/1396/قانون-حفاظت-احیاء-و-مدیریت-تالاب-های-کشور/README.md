@@ -1,6 +1,6 @@
-# قانون حفاظت، احياء و مديريت تالاب هاي كشور
+# قانون حفاظت، احیاء و مدیریت تالاب های کشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-257889: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/257889>
-- Date: 2017-04-24 (approval day: مصوب 1396/02/04 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-25 capture 20210621224245 of https://rc.majlis.ir/fa/law/show/1021128), <https://rc.majlis.ir/fa/law/show/1021128>
+- Date: 2017-04-24 (approval day: تاریخ تصویب 1396/02/04 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: 5

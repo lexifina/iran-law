@@ -1,6 +1,6 @@
 # قانون اصلاح قانون ثبت احوال
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-112715: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/112715>
-- Date: 1940-05-12 (approval day: مصوب 1319/02/22 مجلس شورای ملی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190720001438 of http://qavanin.ir:80/Law/TreeText/112715 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/112715>
+- Date: 2017-06-07 (consolidated text: the page's time-slice list ends with «6_قانون الغاي برخي قوانين از تاريخ 1310/1/1 تا 1328/12/29_1396/03/17»; dated by that latest incorporated amendment's approval day 1396/03/17 (Solar Hijri); original approval مصوب 1319/02/22 مجلس شوراي ملي)
 - Text layer: html
-- Units: 19
+- Units: 20

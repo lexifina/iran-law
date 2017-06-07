@@ -1,6 +1,6 @@
 # قانون اصلاح قانون ثبت احوال
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190823163342 of https://rc.majlis.ir/fa/law/show/90502), <https://rc.majlis.ir/fa/law/show/90502>
-- Date: 1940-05-12 (approval day: تاریخ تصویب 1319/02/22 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190720001438 of http://qavanin.ir:80/Law/TreeText/112715 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/112715>
+- Date: 2017-06-07 (consolidated text: the page's time-slice list ends with «6_قانون الغاي برخي قوانين از تاريخ 1310/1/1 تا 1328/12/29_1396/03/17»; dated by that latest incorporated amendment's approval day 1396/03/17 (Solar Hijri); original approval مصوب 1319/02/22 مجلس شوراي ملي)
 - Text layer: html
-- Units: 55
+- Units: 20

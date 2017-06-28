@@ -1,6 +1,6 @@
 # آيين نامه تشخيص صلاحيت مشاوران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-107393: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/107393>
-- Date: 2004-06-23 (approval day: مصوب 1383/04/03 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190519171750 of http://qavanin.ir:80/Law/TreeText/107393 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/107393>
+- Date: 2017-06-28 (consolidated text: the page's time-slice list ends with «6_الحاق يك تبصره به ماده (26) آيين نامه طبقه بندي و تشخيص صلاحيت پيمانكاران_1396/04/07»; dated by that latest incorporated amendment's approval day 1396/04/07 (Solar Hijri); original approval مصوب 1383/04/03 هيات وزيران)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 20

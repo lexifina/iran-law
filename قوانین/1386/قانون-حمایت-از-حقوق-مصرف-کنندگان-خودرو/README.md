@@ -1,6 +1,6 @@
-# قانون حمایت از حقوق مصرف کنندگان خودرو
+# قانون حمايت از حقوق مصرف كنندگان خودرو
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210411130041 of https://rc.majlis.ir/fa/law/show/97988), <https://rc.majlis.ir/fa/law/show/97988>
-- Date: 2007-06-13 (approval day: تاریخ تصویب 1386/03/23 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190620192935 of http://qavanin.ir:80/Law/TreeText/117491 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/117491>
+- Date: 2017-07-16 (consolidated text: the page's time-slice list ends with «3_قانون هواي پاك_1396/04/25»; dated by that latest incorporated amendment's approval day 1396/04/25 (Solar Hijri); original approval مصوب 1386/03/23 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 11
+- Units: 9

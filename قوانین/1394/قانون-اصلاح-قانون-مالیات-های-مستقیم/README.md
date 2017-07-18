@@ -1,6 +1,6 @@
 # قانون اصلاح قانون ماليات هاي مستقيم
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-114078: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/114078>
-- Date: 2015-07-22 (approval day: مصوب 1394/04/31 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190630022128 of http://www.qavanin.ir:80/Law/TreeText/114078 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/114078>
+- Date: 2017-07-18 (consolidated text: the page's time-slice list ends with «5_قانون اصلاح ماده (86) قانون مالياتهاي مستقيم_1396/04/27»; dated by that latest incorporated amendment's approval day 1396/04/27 (Solar Hijri); original approval مصوب 1394/04/31 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 23

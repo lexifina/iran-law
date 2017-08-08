@@ -1,6 +1,6 @@
-# قانون خدمت وظیفه عمومی
+# قانون خدمت وظيفه عمومي
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20161013135050 of http://rc.majlis.ir/fa/law/show/90966), <https://rc.majlis.ir/fa/law/show/90966>
-- Date: 1984-10-21 (approval day: تاریخ تصویب 1363/07/29 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190723224208 of http://qavanin.ir:80/Law/TreeText/83407 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/83407>
+- Date: 2017-08-08 (consolidated text: the page's time-slice list ends with «18_قانون اصلاح ماده (35) قانون خدمت وظيفه عمومي_1396/05/17»; dated by that latest incorporated amendment's approval day 1396/05/17 (Solar Hijri); original approval مصوب 1363/07/29 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 45
+- Units: 30

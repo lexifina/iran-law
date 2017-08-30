@@ -1,6 +1,6 @@
 # اساسنامه شركت مادرتخصصي مديريت منابع آب ايران
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-105557: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/105557>
-- Date: 2003-02-26 (approval day: مصوب 1381/12/07 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190605041345 of http://qavanin.ir:80/Law/TreeText/105557 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/105557>
+- Date: 2017-08-30 (consolidated text: the page's time-slice list ends with «4_اصلاح اساسنامه شركت مادر تخصصي مديريت منابع آب ايران_1396/06/08»; dated by that latest incorporated amendment's approval day 1396/06/08 (Solar Hijri); original approval مصوب 1381/12/07 هيات وزيران)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 32

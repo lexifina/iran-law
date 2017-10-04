@@ -1,6 +1,6 @@
-# قانون اصلاح قانون مبارزه با مواد مخدر و الحاق موادی به آن مصوب 1367.8.3 مجمع تشخیص مصلحت نظام
+# قانون اصلاح قانون مبارزه با مواد مخدر و الحاق موادي به آن
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20201024231243 of https://rc.majlis.ir/fa/law/show/99642), <https://rc.majlis.ir/fa/law/show/99642>
-- Date: 1997-11-08 (approval day: تاریخ تصویب 1376/08/17 (Solar Hijri) in the MRC record; approving body: مصوبات مجمع تشخیص مصلحت نظام. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190716013030 of http://qavanin.ir:80/Law/TreeText/84416 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/84416>
+- Date: 2017-10-04 (consolidated text: the page's time-slice list ends with «7_قانون الحاق يك ماده به قانون مبارزه با مواد مخدر_1396/07/12»; dated by that latest incorporated amendment's approval day 1396/07/12 (Solar Hijri); original approval مصوب 1376/08/17 مجمع تشخيص مصلحت نظام)
 - Text layer: html
 - Units: 40

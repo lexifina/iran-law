@@ -1,6 +1,6 @@
 # آئين‌نامه تسهيلات اعطائي بانكي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-128771: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/128771>
-- Date: 1984-01-04 (approval day: مصوب 1362/10/14 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190216013316 of http://qavanin.ir:80/Law/TreeText/128771 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/128771>
+- Date: 2017-10-22 (consolidated text: the page's time-slice list ends with «9_اصلاح تبصره (2) الحاقي ماده (6) آيين نامه تسهيلات اعطايي بانكي_1396/07/30»; dated by that latest incorporated amendment's approval day 1396/07/30 (Solar Hijri); original approval مصوب 1362/10/14 هيات وزيران)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 70

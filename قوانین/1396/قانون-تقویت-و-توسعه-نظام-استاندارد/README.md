@@ -1,6 +1,6 @@
-# قانون تقویت و توسعه نظام استاندارد
+# قانون تقويت و توسعه نظام استاندارد
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20180405072818 of http://rc.majlis.ir:80/fa/law/show/1040687), <https://rc.majlis.ir/fa/law/show/1040687>
-- Date: 2017-10-03 (approval day: تاریخ تصویب 1396/07/11 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-259961: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/259961>
+- Date: 2017-11-25 (approval day: مصوب 1396/09/04 مجمع تشخیص مصلحت نظام (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
 - Text layer: html
-- Units: 60
+- Units: 17

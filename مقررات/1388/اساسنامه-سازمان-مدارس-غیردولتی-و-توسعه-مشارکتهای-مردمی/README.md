@@ -1,6 +1,6 @@
 # اساسنامه سازمان مدارس غيردولتي و توسعه مشاركتهاي مردمي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-123984: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/123984>
-- Date: 2009-08-16 (approval day: مصوب 1388/05/25 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20181113090239 of http://qavanin.ir:80/Law/TreeText/123984 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/123984>
+- Date: 2017-12-13 (consolidated text: the page's time-slice list ends with «4_اصلاح اساسنامه سازمان مدارس غيردولتي و توسعه مشاركت هاي مردمي_1396/09/22»; dated by that latest incorporated amendment's approval day 1396/09/22 (Solar Hijri); original approval مصوب 1388/05/25 هيات وزيران)
 - Text layer: html
 - Units: full text (no article headings found)

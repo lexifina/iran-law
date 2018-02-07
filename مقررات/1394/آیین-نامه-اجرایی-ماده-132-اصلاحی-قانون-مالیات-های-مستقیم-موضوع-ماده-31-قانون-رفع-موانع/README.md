@@ -1,6 +1,6 @@
 # آيين نامه اجرايي ماده (132) اصلاحي قانون ماليات هاي مستقيم موضوع ماده (31) قانون رفع موانع توليد رقابت پذير و ارتقاي نظام مالي كشور
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-108536: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/108536>
-- Date: 2016-02-10 (approval day: مصوب 1394/11/21 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190618045133 of http://qavanin.ir:80/Law/TreeText/108536 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/108536>
+- Date: 2018-02-07 (consolidated text: the page's time-slice list ends with «2_الحاق ماده (14) به آيين نامه اجرايي ماده (132) اصلاحي قانون ماليات هاي مستقيم موضوع ماده (31) قانون رفع موانع توليد رقابت پذير و ارتقاي نظام مالي كشور_1396/11/18»; dated by that latest incorporated amendment's approval day 1396/11/18 (Solar Hijri); original approval مصوب 1394/11/21 هيات وزيران)
 - Text layer: html
 - Units: 13

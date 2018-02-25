@@ -1,6 +1,6 @@
-# ضوابط ایجاد تعادل بین منابع و مصارف آب
+# ضوابط ايجاد تعادل بين منابع و مصارف آب
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-21 capture 20210513183958 of https://rc.majlis.ir/fa/law/show/134432), <https://rc.majlis.ir/fa/law/show/134432>
-- Date: 2008-08-10 (approval day: تاریخ تصویب 1387/05/20 (Solar Hijri) in the MRC record; approving body: مصوبات هیات وزیران. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190421210301 of http://qavanin.ir:80/Law/TreeText/121220 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/121220>
+- Date: 2018-02-25 (consolidated text: the page's time-slice list ends with «2_تصويب نامه در خصوص تشكيل كارگروه ملي «سازگاري با كم آبي»_1396/12/06»; dated by that latest incorporated amendment's approval day 1396/12/06 (Solar Hijri); original approval مصوب 1387/05/20 هيات وزيران)
 - Text layer: html
-- Units: 12
+- Units: 11

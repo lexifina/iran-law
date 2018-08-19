@@ -1,6 +1,6 @@
-# قانون رفع موانع تولید رقابت پذیر و ارتقای نظام مالی کشور
+# قانون رفع موانع توليد رقابت پذير و ارتقاي نظام مالي كشور
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210412185939 of https://rc.majlis.ir/fa/law/show/929088), <https://rc.majlis.ir/fa/law/show/929088>
-- Date: 2015-04-21 (approval day: تاریخ تصویب 1394/02/01 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190719181609 of http://qavanin.ir:80/Law/TreeText/248208 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/248208>
+- Date: 2018-08-19 (consolidated text: the page's time-slice list ends with «8_آيين نامه اجرايي قانون مجازات استفاده كنندگان غيرمجاز از آب، برق‌، تلفن، فاضلاب و گاز_1397/05/28»; dated by that latest incorporated amendment's approval day 1397/05/28 (Solar Hijri); original approval مصوب 1394/02/01 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 62
+- Units: 63

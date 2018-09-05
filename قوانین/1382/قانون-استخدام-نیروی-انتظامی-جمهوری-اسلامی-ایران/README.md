@@ -1,6 +1,6 @@
-# قانون استخدام نیروی انتظامی جمهوری اسلامی ایران
+# قانون استخدام نيروي انتظامي جمهوري اسلامي ايران
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190822100343 of https://rc.majlis.ir/fa/law/show/93999), <https://rc.majlis.ir/fa/law/show/93999>
-- Date: 2004-03-10 (approval day: تاریخ تصویب 1382/12/20 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725072649 of http://qavanin.ir:80/Law/TreeText/86167 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/86167>
+- Date: 2018-09-05 (consolidated text: the page's time-slice list ends with «10_قانون دائمي شدن قانون استخدام نيروي انتظامي جمهوري اسلامي ايران_1397/06/14»; dated by that latest incorporated amendment's approval day 1397/06/14 (Solar Hijri); original approval مصوب 1382/12/20 كميسيون مشترك اجتماعي و امنيت ملي و سياست خارجي و برنامه و بودجه و محاسبات مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 213
+- Units: 24

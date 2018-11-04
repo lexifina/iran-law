@@ -1,6 +1,6 @@
 # آيين نامه اجرايي ماده (6) قانون حمايت از حقوق مصرف كنندگان
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-185296: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/185296>
-- Date: 2011-10-02 (approval day: مصوب 1390/07/10 وزرای عضو کمیسیون لوایح هیات دولت (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190105035147 of http://www.qavanin.ir:80/Law/TreeText/185296 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/185296>
+- Date: 2018-11-04 (consolidated text: the page's time-slice list ends with «2_اصلاح ماده (7) آيين نامه اجرايي ماده (6) قانون حمايت از حقوق مصرف كنندگان_1397/08/13»; dated by that latest incorporated amendment's approval day 1397/08/13 (Solar Hijri); original approval مصوب 1390/07/10 وزراي عضو كميسيون لوايح هيأت دولت)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 7

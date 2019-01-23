@@ -1,6 +1,6 @@
-# قانون اصلاح قانون مبارزه با پولشويي
+# قانون اصلاح قانون مبارزه با پولشویی
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-264042: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/264042>
-- Date: 2018-09-25 (approval day: مصوب 1397/07/03 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210417134155 of https://rc.majlis.ir/fa/law/show/1107413), <https://rc.majlis.ir/fa/law/show/1107413>
+- Date: 2019-01-23 (approval day: تاریخ تصویب 1397/11/03 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 13
+- Units: 21

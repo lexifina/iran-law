@@ -1,6 +1,6 @@
-# قانون مدیریت خدمات کشوری
+# قانون مديريت خدمات كشوري
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Common Crawl CC-MAIN-2021-17 capture 20210411204737 of https://rc.majlis.ir/fa/law/show/130021), <https://rc.majlis.ir/fa/law/show/130021>
-- Date: 2007-09-30 (approval day: تاریخ تصویب 1386/07/08 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190604213631 of http://qavanin.ir:80/Law/TreeText/119146 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/119146>
+- Date: 2019-03-17 (consolidated text: the page's time-slice list ends with «55_قانون دائمي شدن قانون مديريت خدمات كشوري_1397/12/26»; dated by that latest incorporated amendment's approval day 1397/12/26 (Solar Hijri); original approval مصوب 1386/07/08 كميسيون مجلس)
 - Text layer: html
-- Units: 126
+- Units: 128

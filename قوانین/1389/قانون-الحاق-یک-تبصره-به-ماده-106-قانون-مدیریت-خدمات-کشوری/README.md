@@ -1,6 +1,6 @@
-# قانون الحاق یک تبصره به ماده (106) قانون مدیریت خدمات کشوری مصوب 1386
+# قانون الحاق يك تبصره به ماده (106) قانون مديريت خدمات كشوري
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20160611130206 of http://rc.majlis.ir:80/fa/law/show/788902), <https://rc.majlis.ir/fa/law/show/788902>
-- Date: 2010-09-28 (approval day: تاریخ تصویب 1389/07/06 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190725071952 of http://qavanin.ir:80/Law/TreeText/175307 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/175307>
+- Date: 2019-03-17 (consolidated text: the page's time-slice list ends with «7_قانون دائمي شدن قانون مديريت خدمات كشوري_1397/12/26»; dated by that latest incorporated amendment's approval day 1397/12/26 (Solar Hijri); original approval مصوب 1389/07/06 مجلس شوراي اسلامي)
 - Text layer: html
 - Units: full text (no article headings found)

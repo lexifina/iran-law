@@ -1,6 +1,6 @@
 # آيين نامه شيوه تشكيل شعب تخصصي مراجع قضايي
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-265142: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/265142>
-- Date: 2019-05-18 (approval day: مصوب 1398/02/28 رئیس قوه قضائیه (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Common Crawl CC-MAIN-2019-26 capture 20190626071914 of http://qavanin.ir/Law/TreeText/265142 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/265142>
+- Date: 2019-05-22 (approval day: مصوب 1398/03/01 رئيس حوزه رياست قوه قضاييه (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: full text (no article headings found)
+- Units: 10

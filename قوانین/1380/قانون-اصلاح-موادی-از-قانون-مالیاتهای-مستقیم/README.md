@@ -1,6 +1,6 @@
 # قانون اصلاح موادي از قانون مالياتهاي مستقيم
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-85751: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/85751>
-- Date: 2002-02-16 (approval day: مصوب 1380/11/27 مجلس شورای اسلامی (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Internet Archive capture 20190720002339 of http://qavanin.ir:80/Law/TreeText/85751 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/85751>
+- Date: 2019-06-10 (consolidated text: the page's time-slice list ends with «6_قانون اصلاح بند (3) ماده (2) قانون ماليات هاي مستقيم با اصلاحات بعدي آن_1398/03/20»; dated by that latest incorporated amendment's approval day 1398/03/20 (Solar Hijri); original approval مصوب 1380/11/27 مجلس شوراي اسلامي)
 - Text layer: html
-- Units: 33
+- Units: 35

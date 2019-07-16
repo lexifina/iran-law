@@ -1,6 +1,6 @@
-# قانون موافقتنامه تشویق و حمایت متقابل از سرمایه گذاری بین دولت جمهوری اسلامی ایران و دولت جمهوری عراق
+# قانون موافقتنامه تشویق و حمایت متقابل از سرمایه گذاری بین دولت جمهوری اسلامی ایران و دولت جمهوری چک
 
-- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: https://www.kaggle.com/datasets/mrsmde/rc-majlis-ir-laws (law_cleaned.csv, MIT licence, crawled to 2024-04-29): third-party copy of the MRC record; its line breaks were collapsed and paragraphs are re-split at article headings; no archived copy exists), <https://rc.majlis.ir/fa/law/show/1554516>
-- Date: 2019-06-10 (approval day: تاریخ تصویب 1398/03/20 (Solar Hijri; the dataset's date field, the MRC record's approval day); approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
+- Source: مرکز پژوهش‌های مجلس شورای اسلامی (Islamic Parliament Research Center) (copy: Internet Archive capture 20190819134652 of https://rc.majlis.ir/fa/law/show/1212118), <https://rc.majlis.ir/fa/law/show/1212118>
+- Date: 2019-07-16 (approval day: تاریخ تصویب 1398/04/25 (Solar Hijri) in the MRC record; approving body: مصوبات مجلس شورا. Dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
-- Units: 14
+- Units: 18

@@ -1,6 +1,6 @@
-# تصويب نامه در خصوص پرداخت كليه مستمري هاي بازنشستگي، از كارافتادگي و مجموع مستمري بازماندگان مشمولين قانون تامين اجتماعي (برقرار شده تا پايان 1398)
+# تصويب نامه در خصوص پرداخت كليه مستمري هاي بازنشستگي، از كارافتادگي و مجموع مستمري بازماندگان مشمولين قانون تامين اجتماعي از تاريخ (01 /01 /1399)
 
-- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-286714: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/286714>
-- Date: 2020-06-21 (approval day: مصوب 1399/04/01 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy: Common Crawl CC-MAIN-2020-40 capture 20200929003431 of http://qavanin.ir/Law/TreeText/286714 (the live site serves a JS challenge and is not fetched)), <https://qavanin.ir/Law/TreeText/286714>
+- Date: 2020-06-21 (approval day: مصوب 1399/04/01 هيات وزيران (Solar Hijri, page heading); dated by the approval day (the day the instrument was made); the source gives no publication day)
 - Text layer: html
 - Units: full text (no article headings found)

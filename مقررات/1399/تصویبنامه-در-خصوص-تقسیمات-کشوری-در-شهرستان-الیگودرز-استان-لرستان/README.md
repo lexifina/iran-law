@@ -1,0 +1,6 @@
+# تصويبنامه در خصوص تقسيمات كشوري در شهرستان اليگودرز استان لرستان
+
+- Source: معاونت حقوقی ریاست جمهوری، qavanin.ir (copy) (copy: https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws row ir-qavanin-290933: third-party copy of qavanin.ir (official laws portal of the Vice-Presidency for Legal Affairs); not fetched from qavanin.ir, which serves a challenge; verification against the official text pending), <https://qavanin.ir/Law/TreeText/290933>
+- Date: 2020-12-30 (approval day: مصوب 1399/10/10 هیات وزیران (Solar Hijri, in the qavanin.ir title); the source gives no Official Gazette publication day, so the version is dated by its approval day)
+- Text layer: html
+- Units: full text (no article headings found)

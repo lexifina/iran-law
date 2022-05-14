@@ -1,0 +1,6 @@
+# مصوبه جلسه بيست و سوم شوراي اجرايي فناوري اطلاعات کشور
+
+- Source: روزنامه رسمی جمهوری اسلامی ایران (Official Gazette) (copy: Internet Archive capture 20220614152449 of https://www.rrk.ir/Laws/PrintLaw.aspx?Code=25766 (rrk.ir is not fetched live)), <https://rrk.ir/Laws/ShowLaw.aspx?Code=25766>
+- Date: 2022-05-14 (publication day of the Official Gazette (روزنامه رسمی) شماره 22471، ویژه‌نامه 1538 of 1401/02/24 (lblPDate); the regulation is dated by its Gazette publication)
+- Text layer: html
+- Units: 6

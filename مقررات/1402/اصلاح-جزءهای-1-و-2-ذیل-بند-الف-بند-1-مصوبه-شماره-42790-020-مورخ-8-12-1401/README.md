@@ -1,0 +1,6 @@
+# اصلاح جزءهاي (۱) و (۲) ذيل بند (الف) بند (۱) مصوبه شماره ۴۲۷۹۰/۰۲۰ مورخ ۸/۱۲/۱۴۰۱
+
+- Source: روزنامه رسمی جمهوری اسلامی ایران (Official Gazette) (copy: Internet Archive capture 20230905130300 of https://rrk.ir/Laws/PrintLaw.aspx?Code=27126 (rrk.ir is not fetched live)), <https://rrk.ir/Laws/ShowLaw.aspx?Code=27126>
+- Date: 2023-05-27 (publication day of the Official Gazette (روزنامه رسمی) شماره 22770، ویژه‌نامه 1668 of 1402/03/06 (lblPDate); the regulation is dated by its Gazette publication)
+- Text layer: html
+- Units: full text (no article headings found)

@@ -1,0 +1,6 @@
+# اصلاح جزء (ب) بند (۱) تصويب‌نامه شماره ۱۶۶۹۹۱/ت۶۱۵۵۳ک مورخ ۱۴/۹/۱۴۰۲
+
+- Source: روزنامه رسمی جمهوری اسلامی ایران (Official Gazette) (copy: Internet Archive capture 20240619033639 of https://rrk.ir/Laws/ShowLaw.aspx?Code=28489 (rrk.ir is not fetched live)), <https://rrk.ir/Laws/ShowLaw.aspx?Code=28489>
+- Date: 2024-02-18 (publication day of the Official Gazette (روزنامه رسمی) شماره 22986، ویژه‌نامه 1782 of 1402/11/29 (lblPDate); the regulation is dated by its Gazette publication)
+- Text layer: html
+- Units: full text (no article headings found)

@@ -1,0 +1,17 @@
+{
+ "corpus": "ir/national/acts",
+ "path": "iran/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Guardian Council of the Constitution (Iran)",
+ "name": "Iran",
+ "code": "IR",
+ "language": "fa",
+ "coverage": "1 acts, 1 dated versions from 1989-07-28 to 1989-07-28; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1989-07-28",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Guardian Council of the Constitution (Iran).",
+ "in_force_trailer": "In-force"
+}
